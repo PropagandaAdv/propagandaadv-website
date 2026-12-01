@@ -1,0 +1,238 @@
+{
+ "1440": {
+  "url": "/",
+  "hero": {
+   "id": "fd53e1ad",
+   "cls": "pa-sec pa-hero pa-dark pa-dots",
+   "h": 900,
+   "top": 0,
+   "minH": "900px",
+   "pt": "120px",
+   "pb": "56px",
+   "jc": "center",
+   "bg": "rgb(35, 61, 255)"
+  },
+  "h1Count": 1,
+  "vh": 900,
+  "sw": 1440,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Più clienti per la tua azienda, con un unico percorso digitale.",
+   "ff": "Poppins",
+   "fs": "60px",
+   "fw": "700",
+   "lh": "63px",
+   "ls": "-1.5px",
+   "tt": "none",
+   "color": "rgb(255, 255, 255)",
+   "lines": 2,
+   "maxW": "992px",
+   "w": 992,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 608
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 58
+  },
+  "inner": {
+   "w": 1272,
+   "pt": "0px",
+   "pb": "0px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "1024": {
+  "url": "/",
+  "hero": {
+   "id": "fd53e1ad",
+   "cls": "pa-sec pa-hero pa-dark pa-dots",
+   "h": 768,
+   "top": 0,
+   "minH": "768px",
+   "pt": "120px",
+   "pb": "56px",
+   "jc": "center",
+   "bg": "rgb(35, 61, 255)"
+  },
+  "h1Count": 1,
+  "vh": 768,
+  "sw": 1024,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Più clienti per la tua azienda, con un unico percorso digitale.",
+   "ff": "Poppins",
+   "fs": "45.056px",
+   "fw": "700",
+   "lh": "47.3088px",
+   "ls": "-1.1264px",
+   "tt": "none",
+   "color": "rgb(255, 255, 255)",
+   "lines": 2,
+   "maxW": "992px",
+   "w": 976,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 608
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 58
+  },
+  "inner": {
+   "w": 976,
+   "pt": "0px",
+   "pb": "0px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "768": {
+  "url": "/",
+  "hero": {
+   "id": "fd53e1ad",
+   "cls": "pa-sec pa-hero pa-dark pa-dots",
+   "h": 1024,
+   "top": 0,
+   "minH": "1024px",
+   "pt": "112px",
+   "pb": "40px",
+   "jc": "center",
+   "bg": "rgb(35, 61, 255)"
+  },
+  "h1Count": 1,
+  "vh": 1024,
+  "sw": 768,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Più clienti per la tua azienda, con un unico percorso digitale.",
+   "ff": "Poppins",
+   "fs": "33.792px",
+   "fw": "700",
+   "lh": "35.4816px",
+   "ls": "-0.8448px",
+   "tt": "none",
+   "color": "rgb(255, 255, 255)",
+   "lines": 2,
+   "maxW": "992px",
+   "w": 720,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 608
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 58
+  },
+  "inner": {
+   "w": 720,
+   "pt": "0px",
+   "pb": "0px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "390": {
+  "url": "/",
+  "hero": {
+   "id": "fd53e1ad",
+   "cls": "pa-sec pa-hero pa-dark pa-dots",
+   "h": 844,
+   "top": 0,
+   "minH": "844px",
+   "pt": "112px",
+   "pb": "40px",
+   "jc": "center",
+   "bg": "rgb(35, 61, 255)"
+  },
+  "h1Count": 1,
+  "vh": 844,
+  "sw": 390,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Più clienti per la tua azienda, con un unico percorso digitale.",
+   "ff": "Poppins",
+   "fs": "33.6px",
+   "fw": "700",
+   "lh": "35.28px",
+   "ls": "-0.84px",
+   "tt": "none",
+   "color": "rgb(255, 255, 255)",
+   "lines": 4,
+   "maxW": "992px",
+   "w": 342,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 342
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 58
+  },
+  "inner": {
+   "w": 342,
+   "pt": "0px",
+   "pb": "0px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ }
+}

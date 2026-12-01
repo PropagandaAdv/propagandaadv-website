@@ -1,0 +1,2530 @@
+{
+ "home@1440": {
+  "url": "/",
+  "hero": {
+   "id": "fd53e1ad",
+   "cls": "pa-sec pa-hero pa-dark pa-dots",
+   "h": 900,
+   "top": 0,
+   "minH": "900px",
+   "pt": "120px",
+   "pb": "56px",
+   "jc": "center",
+   "bg": "rgb(35, 61, 255)"
+  },
+  "h1Count": 1,
+  "vh": 900,
+  "sw": 1440,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Più clienti per la tua azienda, con un unico percorso digitale.",
+   "ff": "Poppins",
+   "fs": "60px",
+   "fw": "700",
+   "lh": "63px",
+   "ls": "-1.5px",
+   "tt": "none",
+   "color": "rgb(255, 255, 255)",
+   "lines": 2,
+   "maxW": "992px",
+   "w": 992,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 608
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 58
+  },
+  "inner": {
+   "w": 1272,
+   "pt": "0px",
+   "pb": "0px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "metodo@1440": {
+  "url": "/metodo/",
+  "hero": {
+   "id": "b3ce4d6e",
+   "cls": "pa-sec pa-light pa-hero",
+   "h": 900,
+   "top": 0,
+   "minH": "900px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 900,
+  "sw": 1440,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Un metodo testato, modulare e orientato ai risultati.",
+   "ff": "Poppins",
+   "fs": "64px",
+   "fw": "700",
+   "lh": "67.2px",
+   "ls": "-1.6px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 3,
+   "maxW": "736px",
+   "w": 736,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 608
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 58
+  },
+  "inner": {
+   "w": 1272,
+   "pt": "168px",
+   "pb": "96px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "servizi@1440": {
+  "url": "/servizi/",
+  "hero": {
+   "id": "sv00007",
+   "cls": "pa-sec pa-intro",
+   "h": 900,
+   "top": 0,
+   "minH": "900px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 900,
+  "sw": 1440,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Un processo integrato, non servizi scollegati.",
+   "ff": "Poppins",
+   "fs": "64px",
+   "fw": "700",
+   "lh": "67.2px",
+   "ls": "-1.6px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 3,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 1272,
+   "pt": "128px",
+   "pb": "56px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "progetti@1440": {
+  "url": "/progetti/",
+  "hero": {
+   "id": "pg000001",
+   "cls": "pa-sec pa-intro",
+   "h": 900,
+   "top": 0,
+   "minH": "900px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 900,
+  "sw": 1440,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Aziende reali, risultati misurabili.",
+   "ff": "Poppins",
+   "fs": "64px",
+   "fw": "700",
+   "lh": "67.2px",
+   "ls": "-1.6px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 1272,
+   "pt": "168px",
+   "pb": "96px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "chi-siamo@1440": {
+  "url": "/chi-siamo/",
+  "hero": {
+   "id": "cs00004",
+   "cls": "pa-sec pa-hero-cs",
+   "h": 900,
+   "top": 0,
+   "minH": "900px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(250, 250, 248)"
+  },
+  "h1Count": 1,
+  "vh": 900,
+  "sw": 1440,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "La storia dietro Propaganda Adv.",
+   "ff": "Poppins",
+   "fs": "64px",
+   "fw": "700",
+   "lh": "67.2px",
+   "ls": "-1.6px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 1272,
+   "pt": "168px",
+   "pb": "96px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "contattaci@1440": {
+  "url": "/contattaci/",
+  "hero": {
+   "id": "ct00005",
+   "cls": "pa-sec pa-intro",
+   "h": 900,
+   "top": 0,
+   "minH": "900px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 900,
+  "sw": 1440,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Contattaci",
+   "ff": "Poppins",
+   "fs": "64px",
+   "fw": "700",
+   "lh": "67.2px",
+   "ls": "-1.6px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 1,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "inner": {
+   "w": 1272,
+   "pt": "168px",
+   "pb": "72px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "grazie@1440": {
+  "url": "/grazie/",
+  "hero": {
+   "id": "gz00001",
+   "cls": "pa-sec pa-conf",
+   "h": 900,
+   "top": 0,
+   "minH": "900px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 900,
+  "sw": 1440,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Abbiamo ricevuto correttamente i tuoi dati",
+   "ff": "Poppins",
+   "fs": "64px",
+   "fw": "700",
+   "lh": "67.2px",
+   "ls": "-1.6px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 3,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 1272,
+   "pt": "168px",
+   "pb": "96px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "aggiornamenti@1440": {
+  "url": "/aggiornamenti/",
+  "hero": {
+   "id": "bl0001b",
+   "cls": "pa-sec pa-bl pa-intro",
+   "h": 900,
+   "top": 0,
+   "minH": "900px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 900,
+  "sw": 1440,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Guide e novità su web, advertising e AI.",
+   "ff": "Poppins",
+   "fs": "64px",
+   "fw": "700",
+   "lh": "67.2px",
+   "ls": "-1.6px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 1272,
+   "pt": "168px",
+   "pb": "72px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "progetto@1440": {
+  "url": "/progetto/agripm/",
+  "hero": {
+   "id": "sp0000d",
+   "cls": "pa-sp-hero",
+   "h": 1107,
+   "top": 0,
+   "minH": "0px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "normal",
+   "bg": "rgb(250, 250, 248)"
+  },
+  "h1Count": 1,
+  "vh": 900,
+  "sw": 1440,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "AgriPM",
+   "ff": "Poppins",
+   "fs": "64px",
+   "fw": "700",
+   "lh": "67.2px",
+   "ls": "-1.6px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 1,
+   "maxW": "100%",
+   "w": 1272,
+   "mt": "16px"
+  },
+  "inner": {
+   "w": 1272,
+   "pt": "152px",
+   "pb": "64px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "articolo@1440": {
+  "url": "/2026/11/17/agent-ready-elementor-sito-agenti-ai/",
+  "hero": {
+   "id": "bl0000e",
+   "cls": "pa-sec pa-bl pa-sp-hero",
+   "h": 510,
+   "top": 0,
+   "minH": "0px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "normal",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 900,
+  "sw": 1440,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Il tuo prossimo visitatore non è umano: cos’è Agent Ready di Elementor e perché ",
+   "ff": "Poppins",
+   "fs": "52px",
+   "fw": "700",
+   "lh": "57.2px",
+   "ls": "-1.3px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 4,
+   "maxW": "100%",
+   "w": 860,
+   "mt": "16px"
+  },
+  "inner": {
+   "w": 1272,
+   "pt": "152px",
+   "pb": "40px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "archivio@1440": {
+  "url": "/category/web-design/",
+  "hero": {
+   "id": "bl00008",
+   "cls": "pa-sec pa-bl pa-intro",
+   "h": 525,
+   "top": 0,
+   "minH": "0px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "normal",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 900,
+  "sw": 1440,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Categoria: Web Design",
+   "ff": "Poppins",
+   "fs": "64px",
+   "fw": "700",
+   "lh": "67.2px",
+   "ls": "-1.6px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 0
+  },
+  "inner": {
+   "w": 1272,
+   "pt": "168px",
+   "pb": "72px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "404@1440": {
+  "url": "/xyz-404-test/",
+  "hero": null,
+  "h1Count": 1,
+  "vh": 900,
+  "sw": 1440,
+  "h1": {
+   "tag": "H1",
+   "inHero": false,
+   "text": "La pagina non può essere trovata.",
+   "ff": "-apple-system",
+   "fs": "40px",
+   "fw": "500",
+   "lh": "48px",
+   "ls": "normal",
+   "tt": "none",
+   "color": "rgb(51, 51, 51)",
+   "lines": 1,
+   "maxW": "1140px",
+   "w": 1140,
+   "mt": "8px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "home@1024": {
+  "url": "/",
+  "hero": {
+   "id": "fd53e1ad",
+   "cls": "pa-sec pa-hero pa-dark pa-dots",
+   "h": 768,
+   "top": 0,
+   "minH": "768px",
+   "pt": "120px",
+   "pb": "56px",
+   "jc": "center",
+   "bg": "rgb(35, 61, 255)"
+  },
+  "h1Count": 1,
+  "vh": 768,
+  "sw": 1024,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Più clienti per la tua azienda, con un unico percorso digitale.",
+   "ff": "Poppins",
+   "fs": "45.056px",
+   "fw": "700",
+   "lh": "47.3088px",
+   "ls": "-1.1264px",
+   "tt": "none",
+   "color": "rgb(255, 255, 255)",
+   "lines": 2,
+   "maxW": "992px",
+   "w": 976,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 608
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 58
+  },
+  "inner": {
+   "w": 976,
+   "pt": "0px",
+   "pb": "0px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "metodo@1024": {
+  "url": "/metodo/",
+  "hero": {
+   "id": "b3ce4d6e",
+   "cls": "pa-sec pa-light pa-hero",
+   "h": 768,
+   "top": 0,
+   "minH": "768px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 768,
+  "sw": 1024,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Un metodo testato, modulare e orientato ai risultati.",
+   "ff": "Poppins",
+   "fs": "51.2px",
+   "fw": "700",
+   "lh": "53.76px",
+   "ls": "-1.28px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 3,
+   "maxW": "736px",
+   "w": 736,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 608
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 58
+  },
+  "inner": {
+   "w": 976,
+   "pt": "168px",
+   "pb": "96px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "servizi@1024": {
+  "url": "/servizi/",
+  "hero": {
+   "id": "sv00007",
+   "cls": "pa-sec pa-intro",
+   "h": 768,
+   "top": 0,
+   "minH": "768px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 768,
+  "sw": 1024,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Un processo integrato, non servizi scollegati.",
+   "ff": "Poppins",
+   "fs": "51.2px",
+   "fw": "700",
+   "lh": "53.76px",
+   "ls": "-1.28px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 976,
+   "pt": "128px",
+   "pb": "56px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "progetti@1024": {
+  "url": "/progetti/",
+  "hero": {
+   "id": "pg000001",
+   "cls": "pa-sec pa-intro",
+   "h": 768,
+   "top": 0,
+   "minH": "768px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 768,
+  "sw": 1024,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Aziende reali, risultati misurabili.",
+   "ff": "Poppins",
+   "fs": "51.2px",
+   "fw": "700",
+   "lh": "53.76px",
+   "ls": "-1.28px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 976,
+   "pt": "168px",
+   "pb": "96px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "chi-siamo@1024": {
+  "url": "/chi-siamo/",
+  "hero": {
+   "id": "cs00004",
+   "cls": "pa-sec pa-hero-cs",
+   "h": 768,
+   "top": 0,
+   "minH": "768px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(250, 250, 248)"
+  },
+  "h1Count": 1,
+  "vh": 768,
+  "sw": 1024,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "La storia dietro Propaganda Adv.",
+   "ff": "Poppins",
+   "fs": "51.2px",
+   "fw": "700",
+   "lh": "53.76px",
+   "ls": "-1.28px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 976,
+   "pt": "168px",
+   "pb": "96px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "contattaci@1024": {
+  "url": "/contattaci/",
+  "hero": {
+   "id": "ct00005",
+   "cls": "pa-sec pa-intro",
+   "h": 768,
+   "top": 0,
+   "minH": "768px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 768,
+  "sw": 1024,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Contattaci",
+   "ff": "Poppins",
+   "fs": "51.2px",
+   "fw": "700",
+   "lh": "53.76px",
+   "ls": "-1.28px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 1,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "inner": {
+   "w": 976,
+   "pt": "168px",
+   "pb": "72px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "grazie@1024": {
+  "url": "/grazie/",
+  "hero": {
+   "id": "gz00001",
+   "cls": "pa-sec pa-conf",
+   "h": 768,
+   "top": 0,
+   "minH": "768px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 768,
+  "sw": 1024,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Abbiamo ricevuto correttamente i tuoi dati",
+   "ff": "Poppins",
+   "fs": "51.2px",
+   "fw": "700",
+   "lh": "53.76px",
+   "ls": "-1.28px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 976,
+   "pt": "168px",
+   "pb": "96px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "aggiornamenti@1024": {
+  "url": "/aggiornamenti/",
+  "hero": {
+   "id": "bl0001b",
+   "cls": "pa-sec pa-bl pa-intro",
+   "h": 768,
+   "top": 0,
+   "minH": "768px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 768,
+  "sw": 1024,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Guide e novità su web, advertising e AI.",
+   "ff": "Poppins",
+   "fs": "51.2px",
+   "fw": "700",
+   "lh": "53.76px",
+   "ls": "-1.28px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 976,
+   "pt": "168px",
+   "pb": "72px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "progetto@1024": {
+  "url": "/progetto/agripm/",
+  "hero": {
+   "id": "sp0000d",
+   "cls": "pa-sp-hero",
+   "h": 1003,
+   "top": 0,
+   "minH": "0px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "normal",
+   "bg": "rgb(250, 250, 248)"
+  },
+  "h1Count": 1,
+  "vh": 768,
+  "sw": 1024,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "AgriPM",
+   "ff": "Poppins",
+   "fs": "51.2px",
+   "fw": "700",
+   "lh": "53.76px",
+   "ls": "-1.28px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 1,
+   "maxW": "100%",
+   "w": 976,
+   "mt": "16px"
+  },
+  "inner": {
+   "w": 976,
+   "pt": "152px",
+   "pb": "64px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "articolo@1024": {
+  "url": "/2026/11/17/agent-ready-elementor-sito-agenti-ai/",
+  "hero": {
+   "id": "bl0000e",
+   "cls": "pa-sec pa-bl pa-sp-hero",
+   "h": 488,
+   "top": 0,
+   "minH": "0px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "normal",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 768,
+  "sw": 1024,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Il tuo prossimo visitatore non è umano: cos’è Agent Ready di Elementor e perché ",
+   "ff": "Poppins",
+   "fs": "47.104px",
+   "fw": "700",
+   "lh": "51.8144px",
+   "ls": "-1.1776px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 4,
+   "maxW": "100%",
+   "w": 860,
+   "mt": "16px"
+  },
+  "inner": {
+   "w": 976,
+   "pt": "152px",
+   "pb": "40px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "archivio@1024": {
+  "url": "/category/web-design/",
+  "hero": {
+   "id": "bl00008",
+   "cls": "pa-sec pa-bl pa-intro",
+   "h": 445,
+   "top": 0,
+   "minH": "0px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "normal",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 768,
+  "sw": 1024,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Categoria: Web Design",
+   "ff": "Poppins",
+   "fs": "51.2px",
+   "fw": "700",
+   "lh": "53.76px",
+   "ls": "-1.28px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 1,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 0
+  },
+  "inner": {
+   "w": 976,
+   "pt": "168px",
+   "pb": "72px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "404@1024": {
+  "url": "/xyz-404-test/",
+  "hero": null,
+  "h1Count": 1,
+  "vh": 768,
+  "sw": 1024,
+  "h1": {
+   "tag": "H1",
+   "inHero": false,
+   "text": "La pagina non può essere trovata.",
+   "ff": "-apple-system",
+   "fs": "40px",
+   "fw": "500",
+   "lh": "48px",
+   "ls": "normal",
+   "tt": "none",
+   "color": "rgb(51, 51, 51)",
+   "lines": 1,
+   "maxW": "800px",
+   "w": 800,
+   "mt": "8px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "home@768": {
+  "url": "/",
+  "hero": {
+   "id": "fd53e1ad",
+   "cls": "pa-sec pa-hero pa-dark pa-dots",
+   "h": 1024,
+   "top": 0,
+   "minH": "1024px",
+   "pt": "112px",
+   "pb": "40px",
+   "jc": "center",
+   "bg": "rgb(35, 61, 255)"
+  },
+  "h1Count": 1,
+  "vh": 1024,
+  "sw": 768,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Più clienti per la tua azienda, con un unico percorso digitale.",
+   "ff": "Poppins",
+   "fs": "33.792px",
+   "fw": "700",
+   "lh": "35.4816px",
+   "ls": "-0.8448px",
+   "tt": "none",
+   "color": "rgb(255, 255, 255)",
+   "lines": 2,
+   "maxW": "992px",
+   "w": 720,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 608
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 58
+  },
+  "inner": {
+   "w": 720,
+   "pt": "0px",
+   "pb": "0px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "metodo@768": {
+  "url": "/metodo/",
+  "hero": {
+   "id": "b3ce4d6e",
+   "cls": "pa-sec pa-light pa-hero",
+   "h": 1024,
+   "top": 0,
+   "minH": "1024px",
+   "pt": "136px",
+   "pb": "64px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 1024,
+  "sw": 768,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Un metodo testato, modulare e orientato ai risultati.",
+   "ff": "Poppins",
+   "fs": "38.4px",
+   "fw": "700",
+   "lh": "40.32px",
+   "ls": "-0.96px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "736px",
+   "w": 720,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 608
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 58
+  },
+  "inner": {
+   "w": 720,
+   "pt": "168px",
+   "pb": "96px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "servizi@768": {
+  "url": "/servizi/",
+  "hero": {
+   "id": "sv00007",
+   "cls": "pa-sec pa-intro",
+   "h": 1024,
+   "top": 0,
+   "minH": "1024px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 1024,
+  "sw": 768,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Un processo integrato, non servizi scollegati.",
+   "ff": "Poppins",
+   "fs": "38.4px",
+   "fw": "700",
+   "lh": "40.32px",
+   "ls": "-0.96px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 720,
+   "pt": "112px",
+   "pb": "56px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "progetti@768": {
+  "url": "/progetti/",
+  "hero": {
+   "id": "pg000001",
+   "cls": "pa-sec pa-intro",
+   "h": 1024,
+   "top": 0,
+   "minH": "1024px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 1024,
+  "sw": 768,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Aziende reali, risultati misurabili.",
+   "ff": "Poppins",
+   "fs": "38.4px",
+   "fw": "700",
+   "lh": "40.32px",
+   "ls": "-0.96px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 1,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 720,
+   "pt": "136px",
+   "pb": "80px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "chi-siamo@768": {
+  "url": "/chi-siamo/",
+  "hero": {
+   "id": "cs00004",
+   "cls": "pa-sec pa-hero-cs",
+   "h": 1024,
+   "top": 0,
+   "minH": "1024px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(250, 250, 248)"
+  },
+  "h1Count": 1,
+  "vh": 1024,
+  "sw": 768,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "La storia dietro Propaganda Adv.",
+   "ff": "Poppins",
+   "fs": "38.4px",
+   "fw": "700",
+   "lh": "40.32px",
+   "ls": "-0.96px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 1,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 720,
+   "pt": "132px",
+   "pb": "80px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "contattaci@768": {
+  "url": "/contattaci/",
+  "hero": {
+   "id": "ct00005",
+   "cls": "pa-sec pa-intro",
+   "h": 1024,
+   "top": 0,
+   "minH": "1024px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 1024,
+  "sw": 768,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Contattaci",
+   "ff": "Poppins",
+   "fs": "38.4px",
+   "fw": "700",
+   "lh": "40.32px",
+   "ls": "-0.96px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 1,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "inner": {
+   "w": 720,
+   "pt": "136px",
+   "pb": "56px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "grazie@768": {
+  "url": "/grazie/",
+  "hero": {
+   "id": "gz00001",
+   "cls": "pa-sec pa-conf",
+   "h": 1024,
+   "top": 0,
+   "minH": "1024px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 1024,
+  "sw": 768,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Abbiamo ricevuto correttamente i tuoi dati",
+   "ff": "Poppins",
+   "fs": "38.4px",
+   "fw": "700",
+   "lh": "40.32px",
+   "ls": "-0.96px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 720,
+   "pt": "136px",
+   "pb": "80px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "aggiornamenti@768": {
+  "url": "/aggiornamenti/",
+  "hero": {
+   "id": "bl0001b",
+   "cls": "pa-sec pa-bl pa-intro",
+   "h": 1024,
+   "top": 0,
+   "minH": "1024px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 1024,
+  "sw": 768,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Guide e novità su web, advertising e AI.",
+   "ff": "Poppins",
+   "fs": "38.4px",
+   "fw": "700",
+   "lh": "40.32px",
+   "ls": "-0.96px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 576
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 720,
+   "pt": "136px",
+   "pb": "56px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "progetto@768": {
+  "url": "/progetto/agripm/",
+  "hero": {
+   "id": "sp0000d",
+   "cls": "pa-sp-hero",
+   "h": 805,
+   "top": 0,
+   "minH": "0px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "normal",
+   "bg": "rgb(250, 250, 248)"
+  },
+  "h1Count": 1,
+  "vh": 1024,
+  "sw": 768,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "AgriPM",
+   "ff": "Poppins",
+   "fs": "38.4px",
+   "fw": "700",
+   "lh": "40.32px",
+   "ls": "-0.96px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 1,
+   "maxW": "100%",
+   "w": 720,
+   "mt": "16px"
+  },
+  "inner": {
+   "w": 720,
+   "pt": "88px",
+   "pb": "88px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "articolo@768": {
+  "url": "/2026/11/17/agent-ready-elementor-sito-agenti-ai/",
+  "hero": {
+   "id": "bl0000e",
+   "cls": "pa-sec pa-bl pa-sp-hero",
+   "h": 366,
+   "top": 0,
+   "minH": "0px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "normal",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 1024,
+  "sw": 768,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Il tuo prossimo visitatore non è umano: cos’è Agent Ready di Elementor e perché ",
+   "ff": "Poppins",
+   "fs": "35.328px",
+   "fw": "700",
+   "lh": "38.8608px",
+   "ls": "-0.8832px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 3,
+   "maxW": "100%",
+   "w": 720,
+   "mt": "16px"
+  },
+  "inner": {
+   "w": 720,
+   "pt": "128px",
+   "pb": "32px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "archivio@768": {
+  "url": "/category/web-design/",
+  "hero": {
+   "id": "bl00008",
+   "cls": "pa-sec pa-bl pa-intro",
+   "h": 383,
+   "top": 0,
+   "minH": "0px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "normal",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 1024,
+  "sw": 768,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Categoria: Web Design",
+   "ff": "Poppins",
+   "fs": "38.4px",
+   "fw": "700",
+   "lh": "40.32px",
+   "ls": "-0.96px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 1,
+   "maxW": "672px",
+   "w": 672,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 0
+  },
+  "inner": {
+   "w": 720,
+   "pt": "136px",
+   "pb": "56px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "404@768": {
+  "url": "/xyz-404-test/",
+  "hero": null,
+  "h1Count": 1,
+  "vh": 1024,
+  "sw": 768,
+  "h1": {
+   "tag": "H1",
+   "inHero": false,
+   "text": "La pagina non può essere trovata.",
+   "ff": "-apple-system",
+   "fs": "40px",
+   "fw": "500",
+   "lh": "48px",
+   "ls": "normal",
+   "tt": "none",
+   "color": "rgb(51, 51, 51)",
+   "lines": 2,
+   "maxW": "600px",
+   "w": 600,
+   "mt": "8px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "home@390": {
+  "url": "/",
+  "hero": {
+   "id": "fd53e1ad",
+   "cls": "pa-sec pa-hero pa-dark pa-dots",
+   "h": 844,
+   "top": 0,
+   "minH": "844px",
+   "pt": "112px",
+   "pb": "40px",
+   "jc": "center",
+   "bg": "rgb(35, 61, 255)"
+  },
+  "h1Count": 1,
+  "vh": 844,
+  "sw": 390,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Più clienti per la tua azienda, con un unico percorso digitale.",
+   "ff": "Poppins",
+   "fs": "33.6px",
+   "fw": "700",
+   "lh": "35.28px",
+   "ls": "-0.84px",
+   "tt": "none",
+   "color": "rgb(255, 255, 255)",
+   "lines": 4,
+   "maxW": "992px",
+   "w": 342,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 342
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 58
+  },
+  "inner": {
+   "w": 342,
+   "pt": "0px",
+   "pb": "0px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "metodo@390": {
+  "url": "/metodo/",
+  "hero": {
+   "id": "b3ce4d6e",
+   "cls": "pa-sec pa-light pa-hero",
+   "h": 925,
+   "top": 0,
+   "minH": "844px",
+   "pt": "64px",
+   "pb": "64px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 844,
+  "sw": 390,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Un metodo testato, modulare e orientato ai risultati.",
+   "ff": "Poppins",
+   "fs": "36px",
+   "fw": "700",
+   "lh": "37.8px",
+   "ls": "-0.9px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 4,
+   "maxW": "736px",
+   "w": 342,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 342
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 58
+  },
+  "inner": {
+   "w": 342,
+   "pt": "168px",
+   "pb": "96px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "servizi@390": {
+  "url": "/servizi/",
+  "hero": {
+   "id": "sv00007",
+   "cls": "pa-sec pa-intro",
+   "h": 844,
+   "top": 0,
+   "minH": "844px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 844,
+  "sw": 390,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Un processo integrato, non servizi scollegati.",
+   "ff": "Poppins",
+   "fs": "36px",
+   "fw": "700",
+   "lh": "37.8px",
+   "ls": "-0.9px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 3,
+   "maxW": "672px",
+   "w": 342,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 342
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 342,
+   "pt": "104px",
+   "pb": "32px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "progetti@390": {
+  "url": "/progetti/",
+  "hero": {
+   "id": "pg000001",
+   "cls": "pa-sec pa-intro",
+   "h": 844,
+   "top": 0,
+   "minH": "844px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 844,
+  "sw": 390,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Aziende reali, risultati misurabili.",
+   "ff": "Poppins",
+   "fs": "36px",
+   "fw": "700",
+   "lh": "37.8px",
+   "ls": "-0.9px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "672px",
+   "w": 342,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 342
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 342,
+   "pt": "136px",
+   "pb": "64px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "chi-siamo@390": {
+  "url": "/chi-siamo/",
+  "hero": {
+   "id": "cs00004",
+   "cls": "pa-sec pa-hero-cs",
+   "h": 844,
+   "top": 0,
+   "minH": "844px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(250, 250, 248)"
+  },
+  "h1Count": 1,
+  "vh": 844,
+  "sw": 390,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "La storia dietro Propaganda Adv.",
+   "ff": "Poppins",
+   "fs": "36px",
+   "fw": "700",
+   "lh": "37.8px",
+   "ls": "-0.9px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "672px",
+   "w": 342,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 342
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 342,
+   "pt": "132px",
+   "pb": "80px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "contattaci@390": {
+  "url": "/contattaci/",
+  "hero": {
+   "id": "ct00005",
+   "cls": "pa-sec pa-intro",
+   "h": 844,
+   "top": 0,
+   "minH": "844px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 844,
+  "sw": 390,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Contattaci",
+   "ff": "Poppins",
+   "fs": "36px",
+   "fw": "700",
+   "lh": "37.8px",
+   "ls": "-0.9px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 1,
+   "maxW": "672px",
+   "w": 342,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 342
+  },
+  "inner": {
+   "w": 342,
+   "pt": "136px",
+   "pb": "48px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "grazie@390": {
+  "url": "/grazie/",
+  "hero": {
+   "id": "gz00001",
+   "cls": "pa-sec pa-conf",
+   "h": 844,
+   "top": 0,
+   "minH": "844px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 844,
+  "sw": 390,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Abbiamo ricevuto correttamente i tuoi dati",
+   "ff": "Poppins",
+   "fs": "36px",
+   "fw": "700",
+   "lh": "37.8px",
+   "ls": "-0.9px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 3,
+   "maxW": "672px",
+   "w": 342,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 342
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 342,
+   "pt": "136px",
+   "pb": "64px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "aggiornamenti@390": {
+  "url": "/aggiornamenti/",
+  "hero": {
+   "id": "bl0001b",
+   "cls": "pa-sec pa-bl pa-intro",
+   "h": 844,
+   "top": 0,
+   "minH": "844px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "center",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 844,
+  "sw": 390,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Guide e novità su web, advertising e AI.",
+   "ff": "Poppins",
+   "fs": "36px",
+   "fw": "700",
+   "lh": "37.8px",
+   "ls": "-0.9px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 3,
+   "maxW": "672px",
+   "w": 342,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 342
+  },
+  "btn": {
+   "fs": "16px",
+   "pad": "16px 28px",
+   "h": 56
+  },
+  "inner": {
+   "w": 342,
+   "pt": "136px",
+   "pb": "48px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "progetto@390": {
+  "url": "/progetto/agripm/",
+  "hero": {
+   "id": "sp0000d",
+   "cls": "pa-sp-hero",
+   "h": 582,
+   "top": 0,
+   "minH": "0px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "normal",
+   "bg": "rgb(250, 250, 248)"
+  },
+  "h1Count": 1,
+  "vh": 844,
+  "sw": 390,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "AgriPM",
+   "ff": "Poppins",
+   "fs": "36px",
+   "fw": "700",
+   "lh": "37.8px",
+   "ls": "-0.9px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 1,
+   "maxW": "100%",
+   "w": 342,
+   "mt": "16px"
+  },
+  "inner": {
+   "w": 342,
+   "pt": "72px",
+   "pb": "72px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "articolo@390": {
+  "url": "/2026/11/17/agent-ready-elementor-sito-agenti-ai/",
+  "hero": {
+   "id": "bl0000e",
+   "cls": "pa-sec pa-bl pa-sp-hero",
+   "h": 448,
+   "top": 0,
+   "minH": "0px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "normal",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 844,
+  "sw": 390,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Il tuo prossimo visitatore non è umano: cos’è Agent Ready di Elementor e perché ",
+   "ff": "Poppins",
+   "fs": "32px",
+   "fw": "700",
+   "lh": "35.2px",
+   "ls": "-0.8px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 6,
+   "maxW": "100%",
+   "w": 342,
+   "mt": "16px"
+  },
+  "inner": {
+   "w": 342,
+   "pt": "120px",
+   "pb": "28px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "archivio@390": {
+  "url": "/category/web-design/",
+  "hero": {
+   "id": "bl00008",
+   "cls": "pa-sec pa-bl pa-intro",
+   "h": 469,
+   "top": 0,
+   "minH": "0px",
+   "pt": "0px",
+   "pb": "0px",
+   "jc": "normal",
+   "bg": "rgb(255, 255, 255)"
+  },
+  "h1Count": 1,
+  "vh": 844,
+  "sw": 390,
+  "h1": {
+   "tag": "H1",
+   "inHero": true,
+   "text": "Categoria: Web Design",
+   "ff": "Poppins",
+   "fs": "36px",
+   "fw": "700",
+   "lh": "37.8px",
+   "ls": "-0.9px",
+   "tt": "none",
+   "color": "rgb(0, 0, 0)",
+   "lines": 2,
+   "maxW": "672px",
+   "w": 342,
+   "mt": "16px"
+  },
+  "eyebrow": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "ls": "normal"
+  },
+  "lead": {
+   "fs": "16px",
+   "fw": "400",
+   "lh": "24px",
+   "w": 0
+  },
+  "inner": {
+   "w": 342,
+   "pt": "136px",
+   "pb": "48px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ },
+ "404@390": {
+  "url": "/xyz-404-test/",
+  "hero": null,
+  "h1Count": 1,
+  "vh": 844,
+  "sw": 390,
+  "h1": {
+   "tag": "H1",
+   "inHero": false,
+   "text": "La pagina non può essere trovata.",
+   "ff": "-apple-system",
+   "fs": "40px",
+   "fw": "500",
+   "lh": "48px",
+   "ls": "normal",
+   "tt": "none",
+   "color": "rgb(51, 51, 51)",
+   "lines": 3,
+   "maxW": "none",
+   "w": 370,
+   "mt": "8px"
+  },
+  "hdr": {
+   "h": 72,
+   "pos": "fixed"
+  }
+ }
+}
