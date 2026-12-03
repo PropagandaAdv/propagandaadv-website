@@ -1,0 +1,162 @@
+[
+  {
+    "carousel": "01-panettone-bio",
+    "format": "instagram",
+    "slide": 1,
+    "fit": 1,
+    "minFonts": {
+      "title": 140,
+      "promise": 54
+    },
+    "problems": []
+  },
+  {
+    "carousel": "01-panettone-bio",
+    "format": "instagram",
+    "slide": 2,
+    "fit": 1,
+    "minFonts": {},
+    "problems": []
+  },
+  {
+    "carousel": "01-panettone-bio",
+    "format": "instagram",
+    "slide": 3,
+    "fit": 1,
+    "minFonts": {
+      "text": 60
+    },
+    "problems": []
+  },
+  {
+    "carousel": "01-panettone-bio",
+    "format": "instagram",
+    "slide": 4,
+    "fit": 1,
+    "minFonts": {
+      "text": 60
+    },
+    "problems": []
+  },
+  {
+    "carousel": "01-panettone-bio",
+    "format": "instagram",
+    "slide": 5,
+    "fit": 1,
+    "minFonts": {
+      "text": 60
+    },
+    "problems": []
+  },
+  {
+    "carousel": "01-panettone-bio",
+    "format": "instagram",
+    "slide": 6,
+    "fit": 1,
+    "minFonts": {
+      "win-body": 33
+    },
+    "problems": []
+  },
+  {
+    "carousel": "01-panettone-bio",
+    "format": "instagram",
+    "slide": 7,
+    "fit": 1,
+    "minFonts": {
+      "text": 54
+    },
+    "problems": []
+  },
+  {
+    "carousel": "01-panettone-bio",
+    "format": "instagram",
+    "slide": 8,
+    "fit": 1,
+    "minFonts": {
+      "cta1": 104,
+      "cta2": 56
+    },
+    "problems": []
+  },
+  {
+    "carousel": "01-panettone-bio",
+    "format": "tiktok",
+    "slide": 1,
+    "fit": 1,
+    "minFonts": {
+      "title": 140,
+      "promise": 54
+    },
+    "problems": []
+  },
+  {
+    "carousel": "01-panettone-bio",
+    "format": "tiktok",
+    "slide": 2,
+    "fit": 1,
+    "minFonts": {},
+    "problems": []
+  },
+  {
+    "carousel": "01-panettone-bio",
+    "format": "tiktok",
+    "slide": 3,
+    "fit": 1,
+    "minFonts": {
+      "text": 60
+    },
+    "problems": []
+  },
+  {
+    "carousel": "01-panettone-bio",
+    "format": "tiktok",
+    "slide": 4,
+    "fit": 1,
+    "minFonts": {
+      "text": 60
+    },
+    "problems": []
+  },
+  {
+    "carousel": "01-panettone-bio",
+    "format": "tiktok",
+    "slide": 5,
+    "fit": 1,
+    "minFonts": {
+      "text": 60
+    },
+    "problems": []
+  },
+  {
+    "carousel": "01-panettone-bio",
+    "format": "tiktok",
+    "slide": 6,
+    "fit": 1,
+    "minFonts": {
+      "win-body": 33
+    },
+    "problems": []
+  },
+  {
+    "carousel": "01-panettone-bio",
+    "format": "tiktok",
+    "slide": 7,
+    "fit": 1,
+    "minFonts": {
+      "text": 54
+    },
+    "problems": []
+  },
+  {
+    "carousel": "01-panettone-bio",
+    "format": "tiktok",
+    "slide": 8,
+    "fit": 1,
+    "minFonts": {
+      "cta1": 104,
+      "cta2": 56
+    },
+    "problems": []
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "ui": {
+    "ingredientsTitle": "Ingredienti",
+    "timeLabel": "Tempo",
+    "difficultyLabel": "Difficoltà",
+    "stepLabel": "Passaggio",
+    "promptLabel": "Copia e incolla",
+    "tipLabel": "Il consiglio dello chef",
+    "scroll": "Scorri",
+    "handle": "@propagandaadv____"
+  },
+  "carousels": [
+    {
+      "id": "01",
+      "slug": "panettone-bio",
+      "cover": {
+        "label": "Ricetta AI di Natale n°1",
+        "title": "Il Panettone della Bio",
+        "promise": "riscrivi la bio Instagram aziendale in 10 minuti."
+      },
+      "ingredients": {
+        "items": [
+          { "icon": "sparkle", "text": "un assistente AI (ChatGPT, Claude o Gemini)" },
+          { "icon": "user",    "text": "la tua bio attuale" },
+          { "icon": "target",  "text": "chi è il tuo cliente ideale" },
+          { "icon": "link",    "text": "il link che vuoi far cliccare" }
+        ],
+        "time": "10 min",
+        "difficulty": "facile"
+      },
+      "steps": [
+        "Scrivi in 3 righe cosa vendi, a chi e in che zona lavori. Niente slogan: fatti.",
+        "Incolla il prompt della prossima slide e chiedi 5 versioni. Scegli quella che un cliente capirebbe al volo.",
+        "Chiudi la bio con un'azione chiara (\"Prenota una call\", \"Scarica il catalogo\") e collega un solo link."
+      ],
+      "prompt": [
+        "Sei un social media manager. Riscrivi la bio Instagram della mia azienda in massimo 150 caratteri.",
+        "Cosa vendiamo: [...]",
+        "A chi: [...]",
+        "Zona: [...]",
+        "Azione che voglio far fare: [...]",
+        "Dammi 5 versioni: prima riga = beneficio per il cliente, ultima riga = invito all'azione. Tono chiaro, niente parole vaghe come \"eccellenza\" o \"passione\"."
+      ],
+      "tip": "La prima riga è quella che si legge. Mettici il beneficio per il cliente, non il nome dell'azienda: quello è già nel profilo.",
+      "closing": [
+        "Salva la ricetta e prova oggi.",
+        "Domani la tua bio lavora per te."
+      ]
+    }
+  ]
+}
