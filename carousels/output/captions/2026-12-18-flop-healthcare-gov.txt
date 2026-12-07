@@ -1,0 +1,11 @@
+Il 1° ottobre 2013 gli Stati Uniti lanciano HealthCare.gov. I test del giorno prima avevano mostrato che il sito rallentava troppo già con 1.100 utenti in contemporanea. Poi ne arrivarono 250.000.
+
+Per l'ente di controllo GAO il sito fu lanciato senza la verifica dei requisiti di prestazione.
+
+Prima di una campagna o di un lancio: simula il picco.
+
+Vuoi un test di carico sul tuo sito? Scrivici LANCIO in DM.
+
+Fonti: GAO-14-694 (2014), Wikipedia. Le stime sui costi variano tra fonti.
+
+#webdevelopment #performance #casestudy #sitoweb #ux

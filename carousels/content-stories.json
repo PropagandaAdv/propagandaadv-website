@@ -64,6 +64,1150 @@
         }
       ],
       "caption": "Un bottone e una foto hanno cambiato i numeri di una campagna presidenziale.\n\nNel 2007 il team di Obama ha testato 24 versioni della pagina d'ingresso del sito su 310.382 visitatori. La combinazione vincente ha portato il 40,6% di iscrizioni in più. E i video, che lo staff preferiva, sono andati peggio di tutte le foto.\n\nLezione per il tuo sito: prima di rifarlo, prova. Salva il post.\n\nVuoi un parere sul tuo sito? Scrivici TEST in DM.\n\nFonte: Dan Siroker, Optimizely (29/11/2010). I 60 milioni di dollari sono una stima dell'autore.\n\n#webdesign #sitoweb #abtest #marketing #casestudy"
+    },
+    {
+      "date": "2026-12-09",
+      "slug": "ricetta-homepage-5-secondi",
+      "tag": "Ricetta AI",
+      "tagDate": "n°2",
+      "slides": [
+        {
+          "type": "coverPhoto",
+          "title": "Il tuo sito si fa capire in 5 secondi? Fallo verificare all'AI",
+          "photo": "assets/photos/homepage-5sec.jpg"
+        },
+        {
+          "type": "text",
+          "kicker": "Ingredienti",
+          "text": "Un assistente AI · il testo della parte alta della homepage (titolo, sottotitolo, pulsante) · 15 minuti.",
+          "text2": "Difficoltà: facile."
+        },
+        {
+          "type": "text",
+          "kicker": "Passo 1",
+          "text": "Copia solo il testo che si vede appena apri il sito, prima di scorrere.",
+          "viz": {
+            "kind": "serp",
+            "url": "tuosito.it",
+            "title": "Titolo + sottotitolo + pulsante",
+            "desc": "Solo quello che si vede subito, senza scorrere."
+          }
+        },
+        {
+          "type": "text",
+          "kicker": "Passo 2",
+          "text": "Incollalo con il prompt e chiedi all'AI cosa ha capito: cosa fai, per chi, perché sceglierti.",
+          "viz": {
+            "kind": "rows",
+            "items": [
+              [
+                "1",
+                "Cosa fai?"
+              ],
+              [
+                "2",
+                "Per chi?"
+              ],
+              [
+                "3",
+                "Perché sceglierti?"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "kicker": "Passo 3",
+          "text": "Se una delle tre risposte è sbagliata o vaga, chiedi 3 nuovi titoli e sottotitoli. Scegli il più chiaro."
+        },
+        {
+          "type": "prompt",
+          "kicker": "Il prompt",
+          "prompt": "Fai finta di essere un potenziale cliente che vede questo sito per la prima volta e lo guarda per 5 secondi. Testo: [incolla titolo, sottotitolo e pulsante] Rispondi in una riga a ciascuna domanda: 1) Cosa fa questa azienda? 2) Per chi? 3) Perché dovrei sceglierla? 4) Cosa devo fare adesso? Poi proponi 3 alternative di titolo e sottotitolo più chiare."
+        },
+        {
+          "type": "text",
+          "kicker": "Il consiglio dello chef",
+          "text": "Se l'AI non capisce cosa fai, probabilmente non lo capisce nemmeno un visitatore che ti vede per la prima volta."
+        },
+        {
+          "type": "closing",
+          "cta": "Salva la ricetta.",
+          "sub": "Vuoi che lo guardiamo noi? Scrivici \"HOMEPAGE\" in DM."
+        }
+      ],
+      "caption": "Ricetta AI n°2: la prova dei 5 secondi per la homepage.\n\nCopia il testo che si vede appena apri il sito, incollalo in un assistente AI e chiedi cosa ha capito: cosa fai, per chi, perché sceglierti. Se una risposta è vaga, lo sarà anche per un visitatore.\n\nSalva la ricetta e provala oggi.\n\nVuoi che lo guardiamo noi? Scrivici HOMEPAGE in DM.\n\n#webdesign #homepage #ai #sitoweb #marketing"
+    },
+    {
+      "date": "2026-12-10",
+      "slug": "news-search-console-click-ai",
+      "tag": "News",
+      "tagDate": "1 dic 2026",
+      "slides": [
+        {
+          "type": "coverPhoto",
+          "title": "Google ti fa finalmente vedere quanti click ti porta l'AI",
+          "photo": "assets/photos/google-ai-clicks.jpg"
+        },
+        {
+          "type": "text",
+          "kicker": "La notizia",
+          "text": "Dal 1° dicembre 2026 Search Console mostra anche i click e il CTR che arrivano dalle risposte AI di Google.",
+          "text2": "Lo riporta TechCrunch, citando l'annuncio di Google."
+        },
+        {
+          "type": "number",
+          "kicker": "Cosa si misura",
+          "big": "2",
+          "cap": "funzioni AI di Google ora misurabili: AI Overviews e AI Mode.",
+          "viz": {
+            "kind": "rows",
+            "items": [
+              [
+                "Già",
+                "Impressioni"
+              ],
+              [
+                "Nuovo",
+                "Click"
+              ],
+              [
+                "Nuovo",
+                "Percentuale di click (CTR)"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "number",
+          "kicker": "Il contesto",
+          "big": "73%",
+          "cap": "degli editori ha visto calare il traffico da Google in un anno.",
+          "text2": "Dal report \"The Future of Publishing 2026\", citato da TechCrunch."
+        },
+        {
+          "type": "text",
+          "kicker": "Cosa cambia",
+          "text": "Per la prima volta puoi misurare quanto traffico ti porta l'AI di Google, invece di indovinarlo.",
+          "viz": {
+            "kind": "pair",
+            "items": [
+              {
+                "n": "Impressioni",
+                "s": "Quante volte compari"
+              },
+              {
+                "n": "Click e CTR",
+                "s": "Quante persone entrano",
+                "best": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "split",
+          "k1": "In parole semplici",
+          "t1": "Google ti dice quante volte il tuo sito compare nelle risposte AI e quante persone ci cliccano davvero.",
+          "k2": "Per gli addetti ai lavori",
+          "t2": "In Search Console i dati di AI Overviews e AI Mode includono click, CTR e impressioni. I Query Groups raggruppano gli argomenti per cui compari nei risultati AI."
+        },
+        {
+          "type": "try",
+          "kicker": "Da provare sul tuo sito",
+          "text": "Apri Search Console e guarda i click che arrivano dalle funzioni AI. Segna il numero di oggi: è il tuo punto di partenza.",
+          "note": "Fonte: TechCrunch, 1 dicembre 2026 (Sarah Perez). I dati sul calo di traffico sono citati dal report di settore indicato nell'articolo."
+        },
+        {
+          "type": "closing",
+          "cta": "Salva il post e controlla i tuoi click AI.",
+          "sub": "Vuoi leggere i dati insieme? Scrivici \"AI\" in DM."
+        }
+      ],
+      "caption": "Google ha dato una novità che aspettavamo: in Search Console ora si vedono anche click e CTR che arrivano da AI Overviews e AI Mode, insieme alle impressioni.\n\nIl 1° dicembre 2026 TechCrunch ha riportato l'annuncio. Significa poter misurare, e non più indovinare, quanto traffico porta l'AI di Google al tuo sito.\n\nApri Search Console e segna il numero di oggi.\n\nVuoi leggere i dati insieme? Scrivici AI in DM.\n\nFonte: TechCrunch, 1/12/2026.\n\n#seo #googlesearchconsole #ai #webdesign #news"
+    },
+    {
+      "date": "2026-12-11",
+      "slug": "flop-digg-v4",
+      "tag": "Flop",
+      "tagDate": "2010",
+      "slides": [
+        {
+          "type": "coverPhoto",
+          "title": "Il restyling che ha fatto scappare gli utenti di Digg in pochi giorni",
+          "photo": "assets/photos/digg.jpg"
+        },
+        {
+          "type": "text",
+          "kicker": "Il contesto",
+          "text": "Il 25 agosto 2010 Digg lancia la versione 4, ricostruita da zero.",
+          "text2": "Spariscono funzioni amate dagli utenti.",
+          "viz": {
+            "kind": "rows",
+            "items": [
+              [
+                "✕",
+                "Bury (voto negativo)"
+              ],
+              [
+                "✕",
+                "Preferiti"
+              ],
+              [
+                "✕",
+                "Invii degli amici"
+              ],
+              [
+                "✕",
+                "Pagine \"upcoming\""
+              ]
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "kicker": "La rivolta",
+          "text": "Il 30 agosto gli utenti dichiarano il \"quit Digg day\".",
+          "text2": "Riempiono la home di link presi da Reddit."
+        },
+        {
+          "type": "number",
+          "kicker": "Il crollo",
+          "big": "-26%",
+          "cap": "di visite dagli Stati Uniti da fine agosto 2010, secondo Hitwise.",
+          "text2": "Nel Regno Unito il calo era del 34%.",
+          "viz": {
+            "kind": "bars",
+            "items": [
+              {
+                "v": "-26%",
+                "l": "Stati Uniti",
+                "h": 0.76
+              },
+              {
+                "v": "-34%",
+                "l": "Regno Unito",
+                "h": 1,
+                "best": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "number",
+          "kicker": "Il prezzo",
+          "big": "500mila $",
+          "cap": "per il marchio e il sito, venduti a Betaworks nel luglio 2012.",
+          "text2": "Al picco: oltre 40 milioni di visitatori unici al mese (Hitwise).",
+          "viz": {
+            "kind": "rows",
+            "items": [
+              [
+                "Ago 2010",
+                "Digg v4"
+              ],
+              [
+                "Set 2010",
+                "Visite USA -26%"
+              ],
+              [
+                "Lug 2012",
+                "Vendita a Betaworks"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "split",
+          "k1": "In parole semplici",
+          "t1": "Cambiare tutto insieme, senza ascoltare chi usa il sito ogni giorno, è un rischio enorme. Le persone amano le abitudini.",
+          "k2": "Per gli addetti ai lavori",
+          "t2": "Il rilancio ha spostato il backend da MySQL a Cassandra ed è partito instabile: bug e errori in tutto il sito per settimane."
+        },
+        {
+          "type": "try",
+          "kicker": "Da provare sul tuo sito",
+          "text": "Prima di rifare il sito, cambia un pezzo alla volta e misura cosa succede.",
+          "note": "Fonti: Wikipedia (Digg); Computerworld, 28 settembre 2010 (dati Hitwise). Le stime di traffico variano a seconda della fonte.",
+          "viz": {
+            "kind": "rows",
+            "items": [
+              [
+                "1",
+                "Cambia una cosa"
+              ],
+              [
+                "2",
+                "Misura per due settimane"
+              ],
+              [
+                "3",
+                "Poi decidi"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "closing",
+          "cta": "Salva il post prima del tuo prossimo restyling.",
+          "sub": "Vuoi un parere prima di rifare il sito? Scrivici \"RESTYLING\" in DM."
+        }
+      ],
+      "caption": "Nell'agosto 2010 Digg ha rifatto tutto da zero. Pochi giorni dopo gli utenti hanno dichiarato il \"quit Digg day\".\n\nSecondo Hitwise (citato da Computerworld) le visite dagli Stati Uniti sono calate del 26% da fine agosto, quelle dal Regno Unito del 34%. Nel 2012 il sito è stato venduto a pezzi.\n\nLezione: un restyling si fa a piccoli passi e si misura.\n\nVuoi un parere prima di rifare il tuo sito? Scrivici RESTYLING in DM.\n\nFonti: Wikipedia, Computerworld (28/9/2010). Le stime di traffico variano tra fonti.\n\n#webdesign #ux #restyling #casestudy #sitoweb"
+    },
+    {
+      "date": "2026-12-12",
+      "slug": "sapevi-booking-test",
+      "tag": "Lo sapevi?",
+      "tagDate": "Booking.com",
+      "slides": [
+        {
+          "type": "coverPhoto",
+          "title": "Booking.com ha più di 1.000 test attivi in contemporanea",
+          "photo": "assets/photos/booking.jpg"
+        },
+        {
+          "type": "text",
+          "kicker": "Il dato",
+          "text": "Nel paper \"Democratizing online controlled experiments at Booking.com\", il team scrive che tutti i reparti gestiscono più di mille esperimenti in contemporanea.",
+          "text2": "Autori: Kaufman, Pitchforth e Vermeer."
+        },
+        {
+          "type": "number",
+          "kicker": "In numeri",
+          "big": "1.000+",
+          "cap": "esperimenti in contemporanea sullo stesso sito.",
+          "text2": "Lavorano così da più di dieci anni.",
+          "viz": {
+            "kind": "dots",
+            "n": 60,
+            "hl": 13
+          }
+        },
+        {
+          "type": "text",
+          "kicker": "Chi li lancia",
+          "text": "Non solo i product manager: per il paper, chiunque in azienda può proporre ipotesi e lanciare esperimenti.",
+          "viz": {
+            "kind": "pair",
+            "items": [
+              {
+                "n": "Pochi esperti",
+                "s": "Test lenti",
+                "lose": true
+              },
+              {
+                "n": "Tutti i reparti",
+                "s": "Test continui",
+                "best": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "kicker": "La regola",
+          "text": "Prima di partire, chi lancia un test deve dichiarare obiettivo, metriche e cambiamento atteso.",
+          "text2": "Così si evita di leggere i numeri a posteriori come fa comodo.",
+          "viz": {
+            "kind": "rows",
+            "items": [
+              [
+                "1",
+                "Obiettivo"
+              ],
+              [
+                "2",
+                "Metriche"
+              ],
+              [
+                "3",
+                "Cambiamento atteso"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "split",
+          "k1": "In parole semplici",
+          "t1": "Un sito non si migliora con le opinioni: si migliora provando, in piccolo, e guardando cosa fanno le persone.",
+          "k2": "Per gli addetti ai lavori",
+          "t2": "Registro interno di tutti gli esperimenti passati, ipotesi dichiarate in anticipo e due pipeline di monitoraggio: una quasi in tempo reale, una giornaliera."
+        },
+        {
+          "type": "try",
+          "kicker": "Da provare sul tuo sito",
+          "text": "Parti con un solo test: due titoli o due pulsanti sulla pagina più visitata. Scegli solo quando hai abbastanza visite.",
+          "note": "Fonte: Kaufman, Pitchforth, Vermeer, \"Democratizing online controlled experiments at Booking.com\".",
+          "viz": {
+            "kind": "pair",
+            "items": [
+              {
+                "n": "A",
+                "s": "Invia"
+              },
+              {
+                "n": "B",
+                "s": "Ricevi il preventivo"
+              }
+            ]
+          }
+        },
+        {
+          "type": "closing",
+          "cta": "Salva il post e fai partire il tuo primo test.",
+          "sub": "Vuoi un aiuto a impostarlo? Scrivici \"TEST\" in DM."
+        }
+      ],
+      "caption": "Lo sapevi? Nel loro paper, i team di Booking.com scrivono che tutti i reparti gestiscono più di mille esperimenti in contemporanea e che lavorano così da più di dieci anni.\n\nIl segreto non è un genio del design: è provare, in piccolo, e guardare cosa fanno le persone.\n\nParti da un solo test sulla tua pagina più visitata.\n\nVuoi un aiuto a impostarlo? Scrivici TEST in DM.\n\nFonte: Kaufman, Pitchforth, Vermeer, \"Democratizing online controlled experiments at Booking.com\".\n\n#abtest #webdesign #ux #marketing #booking"
+    },
+    {
+      "date": "2026-12-13",
+      "slug": "ricetta-meta-title-description",
+      "tag": "Ricetta AI",
+      "tagDate": "20 minuti",
+      "slides": [
+        {
+          "type": "coverPhoto",
+          "title": "Titoli e descrizioni su Google: riscrivili in 20 minuti con l'AI",
+          "photo": "assets/photos/meta.jpg"
+        },
+        {
+          "type": "text",
+          "kicker": "Ingredienti",
+          "text": "Un assistente AI · l'elenco delle pagine con titolo e descrizione attuali · cosa vendi e dove.",
+          "text2": "Tempo: 20 min. Difficoltà: facile."
+        },
+        {
+          "type": "text",
+          "kicker": "Passo 1",
+          "text": "Fai l'elenco delle pagine principali con il titolo e la descrizione che hanno oggi.",
+          "viz": {
+            "kind": "serp",
+            "url": "tuosito.it › servizi",
+            "title": "Il titolo della pagina",
+            "desc": "La descrizione che appare sotto il titolo su Google."
+          }
+        },
+        {
+          "type": "text",
+          "kicker": "Passo 2",
+          "text": "Incolla l'elenco con il prompt e chiedi titoli di circa 60 caratteri e descrizioni di circa 155.",
+          "viz": {
+            "kind": "rows",
+            "items": [
+              [
+                "Titolo",
+                "circa 60 caratteri"
+              ],
+              [
+                "Descrizione",
+                "circa 155 caratteri"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "kicker": "Passo 3",
+          "text": "Controlla che ogni titolo sia diverso, dica cosa offri e dove, poi copia i nuovi testi nel sito."
+        },
+        {
+          "type": "prompt",
+          "kicker": "Il prompt",
+          "prompt": "Sei un esperto di SEO. Azienda: [nome, cosa vendiamo, zona]. Ecco le pagine con titolo e descrizione attuali: [elenco]. Per ogni pagina scrivi un nuovo titolo di circa 60 caratteri e una descrizione di circa 155 caratteri. Il titolo deve dire cosa offriamo e dove. La descrizione deve spiegare il vantaggio e finire con un invito all'azione. Ogni titolo deve essere diverso dagli altri. Non inventare servizi che non offriamo."
+        },
+        {
+          "type": "text",
+          "kicker": "Il consiglio dello chef",
+          "text": "Scrivi per la persona che cerca, non per Google: il titolo deve far capire in una riga cosa trova cliccando."
+        },
+        {
+          "type": "closing",
+          "cta": "Salva la ricetta e rinnova i titoli oggi.",
+          "sub": "Vuoi che guardiamo i titoli del tuo sito? Scrivici \"TITOLI\" in DM."
+        }
+      ],
+      "caption": "Ricetta AI: titoli e descrizioni su Google riscritti in 20 minuti.\n\nElenca le pagine principali, incolla titolo e descrizione attuali in un assistente AI e chiedi nuove versioni: titolo di circa 60 caratteri, descrizione di circa 155, ognuna diversa dalle altre.\n\nSalva la ricetta e provala oggi.\n\nVuoi che guardiamo i titoli del tuo sito? Scrivici TITOLI in DM.\n\n#seo #metatitle #ai #sitoweb #marketing"
+    },
+    {
+      "date": "2026-12-14",
+      "slug": "news-google-core-update-dicembre",
+      "tag": "News",
+      "tagDate": "Dic 2026",
+      "slides": [
+        {
+          "type": "coverPhoto",
+          "title": "Google ha già annunciato un altro aggiornamento: il tuo sito è pronto?",
+          "photo": "assets/photos/core-update.jpg"
+        },
+        {
+          "type": "text",
+          "kicker": "La notizia",
+          "text": "Il 24 novembre 2026 Google ha chiuso il core update di novembre. Lo stesso giorno ha annunciato quello di dicembre.",
+          "viz": {
+            "kind": "rows",
+            "items": [
+              [
+                "10 nov",
+                "Parte il core update di novembre"
+              ],
+              [
+                "24 nov",
+                "Completato. Annunciato quello di dicembre"
+              ],
+              [
+                "Dicembre",
+                "Data non ancora comunicata"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "number",
+          "kicker": "Quanto dura",
+          "big": "14",
+          "cap": "giorni: il rollout di novembre, dal 10 al 24.",
+          "text2": "Per dicembre Google non ha dato né una data né una durata."
+        },
+        {
+          "type": "text",
+          "kicker": "Cosa dice Google",
+          "text": "L'aggiornamento di dicembre punta a capire e ordinare meglio i contenuti rilevanti, anche per domande lunghe e complesse.",
+          "text2": "Include risultati più personalizzati per chi ha la personalizzazione attiva."
+        },
+        {
+          "type": "text",
+          "kicker": "Una cosa insolita",
+          "text": "Di solito Google annuncia i core update il giorno in cui partono, non prima.",
+          "text2": "Stavolta ha detto solo che arriverà \"in dicembre 2026\"."
+        },
+        {
+          "type": "split",
+          "k1": "In parole semplici",
+          "t1": "Se le posizioni del tuo sito si muovono, non cambiare tutto di corsa. Aspetta la fine dell'aggiornamento e poi confronta.",
+          "k2": "Per gli addetti ai lavori",
+          "t2": "Le linee guida di Google sui core update consigliano di aspettare una settimana dopo la fine del rollout e di confrontare con la settimana prima dell'inizio."
+        },
+        {
+          "type": "try",
+          "kicker": "Da fare oggi",
+          "text": "Oggi segna posizioni e click delle 10 pagine principali da Search Console. Sarà il tuo punto di confronto.",
+          "note": "Fonti: Google Search Status Dashboard (24 nov 2026), Search Engine Journal, Search Engine Roundtable. Al 7 dicembre 2026 l'aggiornamento non era ancora partito."
+        },
+        {
+          "type": "closing",
+          "cta": "Salva il post e fotografa il tuo sito prima dell'update.",
+          "sub": "Vuoi un check prima di dicembre? Scrivici \"UPDATE\" in DM."
+        }
+      ],
+      "caption": "Google ha chiuso il core update di novembre il 24 novembre e ha subito annunciato quello di dicembre, senza dare una data.\n\nNon cambiare tutto di corsa se le posizioni si muovono: segna oggi posizioni e click delle pagine principali, aspetta la fine del rollout e poi confronta.\n\nVuoi un check prima dell'update? Scrivici UPDATE in DM.\n\nFonti: Google Search Status Dashboard (24/11/2026), Search Engine Journal, Search Engine Roundtable. Controlla lo stato dell'update prima di pubblicare.\n\n#seo #google #coreupdate #webdesign #news"
+    },
+    {
+      "date": "2026-12-15",
+      "slug": "case-vodafone-velocita",
+      "tag": "Case study",
+      "tagDate": "web.dev",
+      "slides": [
+        {
+          "type": "coverPhoto",
+          "title": "Un sito più veloce del 31% ha fatto vendere l'8% in più a Vodafone",
+          "photo": "assets/photos/vodafone-speed.jpg"
+        },
+        {
+          "type": "text",
+          "kicker": "Il test",
+          "text": "Vodafone ha messo a confronto due versioni identiche di una landing page. Una era ottimizzata per la velocità.",
+          "text2": "Metà del traffico a pagamento vedeva la A, metà la B.",
+          "viz": {
+            "kind": "pair",
+            "items": [
+              {
+                "n": "A",
+                "s": "Ottimizzata",
+                "best": true
+              },
+              {
+                "n": "B",
+                "s": "Originale"
+              }
+            ]
+          }
+        },
+        {
+          "type": "number",
+          "kicker": "La velocità",
+          "big": "31%",
+          "cap": "di miglioramento dell'LCP, il tempo in cui compare il contenuto principale.",
+          "text2": "Da 8,3 a 5,7 secondi.",
+          "viz": {
+            "kind": "bars",
+            "items": [
+              {
+                "v": "8,3 s",
+                "l": "Versione B",
+                "h": 1
+              },
+              {
+                "v": "5,7 s",
+                "l": "Versione A",
+                "h": 0.69,
+                "best": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "number",
+          "kicker": "Il risultato",
+          "big": "+8%",
+          "cap": "di vendite totali con la versione veloce.",
+          "text2": "Più 15% di lead sulle visite e più 11% di carrelli sulle visite.",
+          "viz": {
+            "kind": "rows",
+            "items": [
+              [
+                "+8%",
+                "Vendite totali"
+              ],
+              [
+                "+15%",
+                "Lead per visita"
+              ],
+              [
+                "+11%",
+                "Carrelli per visita"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "kicker": "Cosa hanno fatto",
+          "text": "Più rendering sul server e meno JavaScript che blocca la pagina.",
+          "text2": "Immagini ridimensionate e ottimizzate, in particolare l'immagine principale."
+        },
+        {
+          "type": "split",
+          "k1": "In parole semplici",
+          "t1": "Un sito lento fa perdere clienti prima ancora che leggano. Farlo più veloce costa meno che comprare più traffico.",
+          "k2": "Per gli addetti ai lavori",
+          "t2": "Test A/B su landing page con traffico da canali a pagamento, split 50/50, circa 34.000 visite al giorno per versione. LCP misurato con PerformanceObserver su sessioni reali."
+        },
+        {
+          "type": "try",
+          "kicker": "Da provare sul tuo sito",
+          "text": "Misura la velocità della tua pagina principale e correggi per prima l'immagine più grande: spesso è lei a rallentare tutto.",
+          "note": "Fonte: web.dev, caso di studio Vodafone, 17 marzo 2021. I valori assoluti di vendita non sono pubblicati."
+        },
+        {
+          "type": "closing",
+          "cta": "Salva il post e misura la velocità del tuo sito.",
+          "sub": "Vuoi un controllo veloce? Scrivici \"VELOCITÀ\" in DM."
+        }
+      ],
+      "caption": "Vodafone ha messo a confronto due versioni della stessa landing page: una più veloce del 31% (LCP da 8,3 a 5,7 secondi). Risultato: più 8% di vendite totali, più 15% di lead per visita, più 11% di carrelli per visita.\n\nIl test era A/B con traffico a pagamento diviso 50 e 50.\n\nQuanto è veloce il tuo sito? Vuoi un controllo veloce? Scrivici VELOCITÀ in DM.\n\nFonte: web.dev, caso di studio Vodafone (17/3/2021).\n\n#performance #corewebvitals #webdesign #casestudy #ecommerce"
+    },
+    {
+      "date": "2026-12-16",
+      "slug": "ricetta-chatgpt-ti-cita",
+      "tag": "Ricetta AI",
+      "tagDate": "10 minuti",
+      "slides": [
+        {
+          "type": "coverPhoto",
+          "title": "Il tuo sito lo cita ChatGPT? Scoprilo in 10 minuti",
+          "photo": "assets/photos/chatgpt-cita.jpg"
+        },
+        {
+          "type": "text",
+          "kicker": "Ingredienti",
+          "text": "Un assistente AI con ricerca web · il nome della tua azienda · 3 domande che farebbe un cliente.",
+          "text2": "Tempo: 10 min. Difficoltà: facile."
+        },
+        {
+          "type": "text",
+          "kicker": "Passo 1",
+          "text": "Scrivi 3 domande vere che un cliente farebbe, senza nominare la tua azienda.",
+          "viz": {
+            "kind": "rows",
+            "items": [
+              [
+                "1",
+                "Chi mi consigli per [servizio] a [zona]?"
+              ],
+              [
+                "2",
+                "Quanto costa [servizio]?"
+              ],
+              [
+                "3",
+                "Come scelgo [servizio]?"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "kicker": "Passo 2",
+          "text": "Falle all'AI una alla volta. Segna se la tua azienda compare e quali siti vengono citati.",
+          "viz": {
+            "kind": "pair",
+            "items": [
+              {
+                "n": "Compari",
+                "s": "Segnalo",
+                "best": true
+              },
+              {
+                "n": "Non compari",
+                "s": "Cerca perché",
+                "lose": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "kicker": "Passo 3",
+          "text": "Guarda le pagine citate dai concorrenti: cosa spiegano che il tuo sito non dice? Aggiungi quella risposta in una pagina."
+        },
+        {
+          "type": "prompt",
+          "kicker": "Il prompt",
+          "prompt": "Cerca sul web e rispondi a queste 3 domande come se fossi un cliente: 1) [domanda] 2) [domanda] 3) [domanda]. Per ogni risposta elenca le aziende e i siti che citi. Poi dimmi se [nome azienda] compare e, se non compare, quali informazioni mancano per essere consigliata."
+        },
+        {
+          "type": "text",
+          "kicker": "Il consiglio dello chef",
+          "text": "I risultati cambiano da un giorno all'altro e da un assistente all'altro. Ripeti la prova ogni mese e annota cosa cambia."
+        },
+        {
+          "type": "closing",
+          "cta": "Salva la ricetta e fai la prova oggi.",
+          "sub": "Vuoi che la facciamo noi? Scrivici \"CITATO\" in DM."
+        }
+      ],
+      "caption": "Ricetta AI: il tuo sito lo cita ChatGPT?\n\nFai all'AI tre domande vere che farebbe un cliente, senza nominare la tua azienda. Segna se compari e quali siti vengono citati. Poi guarda cosa spiegano quelle pagine che il tuo sito non dice.\n\nSalva la ricetta e fai la prova oggi. Ripetila ogni mese.\n\nVuoi che la facciamo noi? Scrivici CITATO in DM.\n\n#ai #chatgpt #seo #sitoweb #marketing"
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "news-automattic-miles",
+      "tag": "News",
+      "tagDate": "2 dic 2026",
+      "slides": [
+        {
+          "type": "coverPhoto",
+          "title": "L'azienda di WordPress.com ha comprato un'AI che ridisegna i siti",
+          "photo": "assets/photos/miles-wordpress.jpg"
+        },
+        {
+          "type": "text",
+          "kicker": "La notizia",
+          "text": "Il 2 dicembre 2026 Automattic ha annunciato l'acquisizione di Miles, un agente AI per progettare siti WordPress.",
+          "text2": "Il fondatore, Andy Peatling, torna in Automattic."
+        },
+        {
+          "type": "text",
+          "kicker": "Cosa fa",
+          "text": "Crea un sito nuovo o ridisegna uno esistente e lo consegna come tema a blocchi modificabile.",
+          "text2": "Funziona nel browser dentro wp-admin o insieme ad agenti di codice come Claude Code, Codex e Cursor.",
+          "viz": {
+            "kind": "rows",
+            "items": [
+              [
+                "1",
+                "Un testo o un sito esistente"
+              ],
+              [
+                "2",
+                "Brief e proposte di layout"
+              ],
+              [
+                "3",
+                "Tema a blocchi WordPress"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "number",
+          "kicker": "I clienti",
+          "big": "90",
+          "cap": "giorni gratis per i clienti Miles a pagamento, più un anno di WordPress.com Business."
+        },
+        {
+          "type": "text",
+          "kicker": "Il retroscena",
+          "text": "Prezzo e condizioni dell'accordo non sono stati resi noti.",
+          "text2": "TechCrunch lo inquadra in un periodo di cambi ai vertici e licenziamenti in Automattic."
+        },
+        {
+          "type": "split",
+          "k1": "In parole semplici",
+          "t1": "Un'AI può partire da un testo o da un sito che hai già e proporre un nuovo design. Il risultato resta modificabile da chi gestisce il sito.",
+          "k2": "Per gli addetti ai lavori",
+          "t2": "Secondo TechCrunch, l'input può essere un prompt, un sito esistente o un documento. L'output è un tema a blocchi WordPress nativo."
+        },
+        {
+          "type": "try",
+          "kicker": "Da provare sul tuo sito",
+          "text": "Se hai un sito WordPress, fai una copia di test e chiedi a un'AI una nuova home. Confrontala con quella attuale prima di decidere.",
+          "note": "Fonti: Automattic (2 dicembre 2026); TechCrunch, 3 dicembre 2026 (Ivan Mehta)."
+        },
+        {
+          "type": "closing",
+          "cta": "Salva il post e tieni d'occhio l'AI per WordPress.",
+          "sub": "Hai un sito WordPress da rifare? Scrivici \"WORDPRESS\" in DM."
+        }
+      ],
+      "caption": "Il 2 dicembre 2026 Automattic ha annunciato l'acquisto di Miles, un agente AI che crea o ridisegna siti WordPress e li consegna come tema a blocchi modificabile.\n\nCondizioni dell'accordo non rese note. I clienti Miles a pagamento hanno 90 giorni gratis più un anno di WordPress.com Business.\n\nHai un sito WordPress da rifare? Scrivici WORDPRESS in DM.\n\nFonti: Automattic (2/12/2026), TechCrunch (3/12/2026).\n\n#wordpress #ai #webdesign #news #sitoweb"
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "flop-healthcare-gov",
+      "tag": "Flop",
+      "tagDate": "2013",
+      "slides": [
+        {
+          "type": "coverPhoto",
+          "title": "Il sito sanitario degli USA fu lanciato senza verificare che funzionasse",
+          "photo": "assets/photos/healthcare.jpg"
+        },
+        {
+          "type": "text",
+          "kicker": "Il lancio",
+          "text": "Il 1° ottobre 2013 viene lanciato HealthCare.gov, il sito per iscriversi all'assicurazione sanitaria negli Stati Uniti.",
+          "text2": "Gli utenti trovano subito lunghe attese ed errori."
+        },
+        {
+          "type": "number",
+          "kicker": "I test",
+          "big": "1.100",
+          "cap": "utenti in contemporanea: il limite oltre cui il sito rallentava troppo nei test del giorno prima.",
+          "text2": "Poi ne arrivarono 250.000, contro i 50-60.000 previsti, secondo il CTO Todd Park.",
+          "viz": {
+            "kind": "rows",
+            "items": [
+              [
+                "1.100",
+                "Limite nei test"
+              ],
+              [
+                "60.000",
+                "Previsti"
+              ],
+              [
+                "250.000",
+                "Arrivati"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "kicker": "Cosa dice GAO",
+          "text": "L'ente di controllo americano GAO scrive che il sito fu lanciato senza la verifica dei requisiti di prestazione.",
+          "text2": "La valutazione di prontezza fu spostata da marzo a settembre 2013.",
+          "viz": {
+            "kind": "rows",
+            "items": [
+              [
+                "Marzo",
+                "Verifica prevista"
+              ],
+              [
+                "Settembre",
+                "Verifica spostata"
+              ],
+              [
+                "1° ottobre",
+                "Lancio"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "number",
+          "kicker": "Il budget",
+          "big": "292 mln",
+          "cap": "di dollari: il budget del contratto principale con CGI, cresciuto da 93,7 milioni prima del lancio.",
+          "text2": "I costi totali sono stimati in modo diverso da fonte a fonte."
+        },
+        {
+          "type": "split",
+          "k1": "In parole semplici",
+          "t1": "Un sito non è finito quando arriva la data stabilita: è finito quando regge il traffico vero. Provare prima costa meno che scusarsi dopo.",
+          "k2": "Per gli addetti ai lavori",
+          "t2": "Mancarono test di carico prima del lancio e i requisiti di prestazione non furono verificati. GAO segnala anche la mancanza di una strategia di acquisizione richiesta."
+        },
+        {
+          "type": "try",
+          "kicker": "Da provare sul tuo sito",
+          "text": "Prima di una campagna o di un lancio, simula il picco: quante persone può reggere il tuo sito in contemporanea?",
+          "note": "Fonti: GAO-14-694 (30 luglio 2014); Wikipedia, HealthCare.gov. Le stime sui costi totali variano tra fonti."
+        },
+        {
+          "type": "closing",
+          "cta": "Salva il post prima del tuo prossimo lancio.",
+          "sub": "Vuoi un test di carico sul tuo sito? Scrivici \"LANCIO\" in DM."
+        }
+      ],
+      "caption": "Il 1° ottobre 2013 gli Stati Uniti lanciano HealthCare.gov. I test del giorno prima avevano mostrato che il sito rallentava troppo già con 1.100 utenti in contemporanea. Poi ne arrivarono 250.000.\n\nPer l'ente di controllo GAO il sito fu lanciato senza la verifica dei requisiti di prestazione.\n\nPrima di una campagna o di un lancio: simula il picco.\n\nVuoi un test di carico sul tuo sito? Scrivici LANCIO in DM.\n\nFonti: GAO-14-694 (2014), Wikipedia. Le stime sui costi variano tra fonti.\n\n#webdevelopment #performance #casestudy #sitoweb #ux"
+    },
+    {
+      "date": "2026-12-19",
+      "slug": "case-govuk-1882-siti",
+      "tag": "Case study",
+      "tagDate": "GOV.UK",
+      "slides": [
+        {
+          "type": "coverPhoto",
+          "title": "Il governo britannico ha sostituito 1.882 siti con uno solo",
+          "photo": "assets/photos/govuk.jpg"
+        },
+        {
+          "type": "text",
+          "kicker": "Il problema",
+          "text": "Nel 2011 il governo britannico gestiva quasi 2.000 siti di ministeri e agenzie.",
+          "text2": "Secondo Public Digital, il Government Digital Service ha iniziato sostituendone 1.882 con GOV.UK.",
+          "viz": {
+            "kind": "pair",
+            "items": [
+              {
+                "n": "1.882 siti",
+                "s": "Prima",
+                "lose": true
+              },
+              {
+                "n": "1 sito",
+                "s": "GOV.UK",
+                "best": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "number",
+          "kicker": "Il costo",
+          "big": "<30%",
+          "cap": "del costo annuo di ciò che sostituiva, secondo Public Digital.",
+          "text2": "Il dato è dell'agenzia: non indica metodo né anno.",
+          "viz": {
+            "kind": "bars",
+            "items": [
+              {
+                "v": "100%",
+                "l": "Siti sostituiti",
+                "h": 1
+              },
+              {
+                "v": "<30%",
+                "l": "GOV.UK",
+                "h": 0.3,
+                "best": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "number",
+          "kicker": "I risparmi",
+          "big": "£1,7 mld",
+          "cap": "di risparmi dichiarati dal governo nel 2014/15 grazie alla trasformazione digitale.",
+          "text2": "Dal blog GDS: oltre 600 milioni attribuiti a GDS, 61,5 a GOV.UK."
+        },
+        {
+          "type": "text",
+          "kicker": "Il tempo",
+          "text": "Secondo Public Digital, GOV.UK era online entro un anno dall'inizio dei lavori di GDS.",
+          "text2": "Un solo sito, un solo posto dove cercare."
+        },
+        {
+          "type": "split",
+          "k1": "In parole semplici",
+          "t1": "Meno siti, ma fatti meglio: chi cerca un servizio non deve sapere quale ufficio se ne occupa. Trova tutto in un posto.",
+          "k2": "Per gli addetti ai lavori",
+          "t2": "Consolidamento di molti siti in un'unica piattaforma: un solo punto di manutenzione e meno costi di gestione."
+        },
+        {
+          "type": "try",
+          "kicker": "Da provare sul tuo sito",
+          "text": "Elenca tutte le pagine e i sotto-siti che hai. Per ognuno chiediti: serve ancora a qualcuno? Se no, unisci o elimina.",
+          "note": "Fonti: Public Digital (storia cliente GDS); blog GDS, 23 ottobre 2015. I dati sui costi sono dichiarati da chi li pubblica."
+        },
+        {
+          "type": "closing",
+          "cta": "Salva il post e fai pulizia nel tuo sito.",
+          "sub": "Vuoi un audit del tuo sito? Scrivici \"AUDIT\" in DM."
+        }
+      ],
+      "caption": "Nel 2011 il governo britannico aveva quasi 2.000 siti. Secondo Public Digital, il Government Digital Service ha iniziato sostituendone 1.882 con GOV.UK, a meno del 30% del costo annuo di ciò che sostituiva.\n\nI dati sui costi sono dichiarati dall'agenzia e da GDS, non verificati in modo indipendente.\n\nLezione: meno siti, fatti meglio. Elenca le tue pagine e chiediti quali servono ancora.\n\nVuoi un audit del tuo sito? Scrivici AUDIT in DM.\n\nFonti: Public Digital, blog GDS (23/10/2015).\n\n#webdesign #ux #govuk #casestudy #sitoweb"
+    },
+    {
+      "date": "2026-12-20",
+      "slug": "ricetta-modulo-contatti",
+      "tag": "Ricetta AI",
+      "tagDate": "n°11",
+      "slides": [
+        {
+          "type": "coverPhoto",
+          "title": "Il tuo modulo contatti spaventa? Rendilo più corto e più invitante con l'AI.",
+          "photo": "assets/photos/modulo.jpg"
+        },
+        {
+          "type": "text",
+          "kicker": "Ingredienti",
+          "text": "Un assistente AI · l'elenco dei campi del tuo modulo · il testo sopra e il pulsante.",
+          "text2": "Tempo: 15 min. Difficoltà: facile."
+        },
+        {
+          "type": "text",
+          "kicker": "Passo 1",
+          "text": "Scrivi tutti i campi del modulo e per ognuno a cosa ti serve davvero.",
+          "viz": {
+            "kind": "form",
+            "items": [
+              "Nome",
+              "Email",
+              "Telefono",
+              "Messaggio"
+            ],
+            "btn": "Invia"
+          }
+        },
+        {
+          "type": "text",
+          "kicker": "Passo 2",
+          "text": "Con il prompt chiedi quali campi togliere, quali rendere facoltativi e come riscrivere titolo e pulsante.",
+          "viz": {
+            "kind": "pair",
+            "items": [
+              {
+                "n": "Togli",
+                "s": "Campi inutili",
+                "lose": true
+              },
+              {
+                "n": "Facoltativi",
+                "s": "Campi utili ma non urgenti",
+                "best": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "kicker": "Passo 3",
+          "text": "Applica le modifiche e aggiungi sotto il pulsante cosa succede dopo l'invio (es. \"Ti rispondiamo entro 24 ore\")."
+        },
+        {
+          "type": "prompt",
+          "kicker": "Il prompt",
+          "prompt": "Questo è il modulo contatti del mio sito [settore]. Campi e a cosa servono: [...]. Testo sopra il modulo: [...]. Pulsante: [...]. Dimmi quali campi togliere o rendere facoltativi per avere più richieste, spiegando perché in una riga. Poi riscrivi titolo, sottotitolo, pulsante e la frase su cosa succede dopo l'invio. Dammi 3 versioni."
+        },
+        {
+          "type": "text",
+          "kicker": "Il consiglio dello chef",
+          "text": "\"Invia\" non dice niente. \"Ricevi il preventivo\" dice cosa ottieni.",
+          "viz": {
+            "kind": "pair",
+            "items": [
+              {
+                "n": "A",
+                "s": "Invia"
+              },
+              {
+                "n": "B",
+                "s": "Ricevi il preventivo",
+                "best": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "closing",
+          "cta": "Salva la ricetta.",
+          "sub": "Vuoi un parere sul tuo modulo? Scrivici \"MODULO\" in DM."
+        }
+      ],
+      "caption": "Ricetta AI n°11: il modulo contatti che fa compilare.\n\nScrivi tutti i campi e a cosa servono davvero. Poi chiedi all'AI quali togliere, quali rendere facoltativi e come riscrivere titolo e pulsante. Aggiungi sotto il pulsante cosa succede dopo l'invio.\n\n\"Invia\" non dice niente. \"Ricevi il preventivo\" dice cosa ottieni.\n\nVuoi un parere sul tuo modulo? Scrivici MODULO in DM.\n\n#webdesign #ux #conversioni #ai #sitoweb"
+    },
+    {
+      "date": "2026-12-21",
+      "slug": "news-link-ai-overviews-piu-in-basso",
+      "tag": "News",
+      "tagDate": "Nov 2026",
+      "slides": [
+        {
+          "type": "coverPhoto",
+          "title": "Nelle risposte AI di Google i link finiscono sempre più in basso",
+          "photo": "assets/photos/ai-overviews-links.jpg"
+        },
+        {
+          "type": "text",
+          "kicker": "Il dato",
+          "text": "Secondo Peec AI (David Konitzny), tra il 21 settembre e il 20 novembre 2026 i link nelle AI Overviews di Google sono scesi.",
+          "text2": "Lo riporta Search Engine Roundtable, 24 novembre 2026."
+        },
+        {
+          "type": "number",
+          "kicker": "Quanto",
+          "big": "51,8%",
+          "cap": "delle AI Overviews aveva il primo link nel primo terzo della risposta, il 20 novembre.",
+          "text2": "Il 21 settembre erano il 76,8%.",
+          "viz": {
+            "kind": "bars",
+            "items": [
+              {
+                "v": "76,8%",
+                "l": "21 settembre",
+                "h": 1
+              },
+              {
+                "v": "51,8%",
+                "l": "20 novembre",
+                "h": 0.67,
+                "best": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "kicker": "Attenzione",
+          "text": "Nell'articolo non c'è nessun commento di Google.",
+          "text2": "Il dato è di una società terza: è una misura esterna, non una decisione dichiarata."
+        },
+        {
+          "type": "text",
+          "kicker": "Perché conta",
+          "text": "Se il link sta più in basso, è più facile che meno persone lo vedano.",
+          "text2": "Intanto il 73% degli editori ha visto calare il traffico da Google in un anno (The Future of Publishing 2026).",
+          "viz": {
+            "kind": "aibox",
+            "link": "tuosito.it"
+          }
+        },
+        {
+          "type": "split",
+          "k1": "In parole semplici",
+          "t1": "Essere citati nella risposta AI conta, ma conta anche dove compare il tuo link. Misurare il traffico vero è l'unico modo per capirlo.",
+          "k2": "Per gli addetti ai lavori",
+          "t2": "La metrica: quota di AI Overviews con il primo link inline nel primo terzo della risposta. Dato di Peec AI, pubblicato su LinkedIn e X da Konitzny."
+        },
+        {
+          "type": "try",
+          "kicker": "Da fare questa settimana",
+          "text": "In Search Console guarda i click da AI Overviews e AI Mode (novità del 1° dicembre) e confrontali con le impressioni.",
+          "note": "Fonti: Search Engine Roundtable, 24 novembre 2026 (dati Peec AI); TechCrunch, 1 dicembre 2026."
+        },
+        {
+          "type": "closing",
+          "cta": "Salva il post e controlla i click che arrivano dall'AI.",
+          "sub": "Vuoi leggere i dati con noi? Scrivici \"CLICK\" in DM."
+        }
+      ],
+      "caption": "Secondo Peec AI, il 21 settembre il 76,8% delle AI Overviews di Google aveva il primo link nel primo terzo della risposta. Il 20 novembre era il 51,8%.\n\nÈ un dato di una società terza, riportato da Search Engine Roundtable: Google non ha commentato.\n\nControlla in Search Console i click che arrivano da AI Overviews e AI Mode.\n\nVuoi leggere i dati con noi? Scrivici CLICK in DM.\n\nFonti: Search Engine Roundtable (24/11/2026), TechCrunch (1/12/2026).\n\n#seo #ai #google #news #webdesign"
     }
   ]
 }

@@ -1,0 +1,9 @@
+Ricetta AI n°11: il modulo contatti che fa compilare.
+
+Scrivi tutti i campi e a cosa servono davvero. Poi chiedi all'AI quali togliere, quali rendere facoltativi e come riscrivere titolo e pulsante. Aggiungi sotto il pulsante cosa succede dopo l'invio.
+
+"Invia" non dice niente. "Ricevi il preventivo" dice cosa ottieni.
+
+Vuoi un parere sul tuo modulo? Scrivici MODULO in DM.
+
+#webdesign #ux #conversioni #ai #sitoweb

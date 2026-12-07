@@ -1,0 +1,9 @@
+Vodafone ha messo a confronto due versioni della stessa landing page: una più veloce del 31% (LCP da 8,3 a 5,7 secondi). Risultato: più 8% di vendite totali, più 15% di lead per visita, più 11% di carrelli per visita.
+
+Il test era A/B con traffico a pagamento diviso 50 e 50.
+
+Quanto è veloce il tuo sito? Vuoi un controllo veloce? Scrivici VELOCITÀ in DM.
+
+Fonte: web.dev, caso di studio Vodafone (17/3/2021).
+
+#performance #corewebvitals #webdesign #casestudy #ecommerce

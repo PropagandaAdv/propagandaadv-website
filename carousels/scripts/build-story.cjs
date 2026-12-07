@@ -29,6 +29,21 @@ const VIS = {
   ab: () => `<div class="pair ab"><div class="pc"><span class="tagl">A</span><div class="btn g">Invia</div></div><div class="pc"><span class="tagl">B</span><div class="btn">Ricevi il preventivo</div></div></div>`,
 };
 
+const vizHtml = v => {
+  const it = v.items;
+  switch (v.kind) {
+    case 'bars': return `<div class="bars">${it.map(i => `<div class="bar${i.best ? ' best' : ''}"><span class="v">${esc(i.v)}</span><div class="col" style="height:${Math.round(i.h * 300)}px"></div><span class="l">${esc(i.l)}</span></div>`).join('')}</div>`;
+    case 'pair': return `<div class="pair">${it.map(i => `<div class="pc ${i.best ? 'best' : i.lose ? 'lose' : ''}"><span class="n">${esc(i.n)}</span><span class="s">${esc(i.s)}</span></div>`).join('')}</div>`;
+    case 'rows': return `<div class="rows">${it.map((r, ix) => { const [a, b] = Array.isArray(r) ? r : [String(ix + 1), r]; return `<div class="row${r.best ? '' : ''}"><b>${esc(a)}</b><span>${esc(b)}</span></div>`; }).join('')}</div>`;
+    case 'dots': return `<div class="dots">${Array.from({ length: v.n || 60 }, (_, i) => `<i${i === (v.hl ?? -1) ? ' class="hl"' : ''}></i>`).join('')}</div>`;
+    case 'serp': return `<div class="serp"><div class="su">${esc(v.url)}</div><div class="st">${esc(v.title)}</div><div class="sd">${esc(v.desc)}</div></div>`;
+    case 'form': return `<div class="fm">${it.map(f => `<div class="inp">${esc(f)}</div>`).join('')}<div class="btn">${esc(v.btn)}</div></div>`;
+    case 'aibox': return `<div class="aib"><div class="ai-a"><b class="sk" style="width:90%"></b><b class="sk" style="width:75%"></b><b class="sk" style="width:82%"></b><b class="sk" style="width:55%"></b></div><div class="ai-l">${esc(v.link)}</div></div>`;
+  }
+};
+const vis = sl => sl.viz ? vizHtml(sl.viz) : sl.visual ? VIS[sl.visual]() : '';
+const hasV = sl => !!(sl.viz || sl.visual);
+
 function footer(n, closing) {
   const counter = `<span class="counter" data-key="counter">${n}/8</span>`;
   if (closing) return `<div class="footer">${counter}</div>`;
@@ -38,7 +53,7 @@ const shell = (fmt, bg, n, inner, closing, extra = '') =>
   `<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><link rel="stylesheet" href="../../../css/base.css"></head><body class="${fmt}"><div class="slide ${bg}${closing ? ' closing' : ''}">${extra}<div class="main">${inner}</div>${footer(n, closing)}</div></body></html>`;
 
 function slideHtml(sl, n, fmt, meta) {
-  const k = (key, v, cls, tag = 'p') => `<${tag} class="${cls}" data-key="${key}"${/s-title|s-text|s-big|s-cap|card-t|s-cta|s-sub|s-text2/.test(cls) ? ' data-fit' : ''}>${esc(v)}</${tag}>`;
+  const k = (key, v, cls, tag = 'p') => `<${tag} class="${cls}" data-key="${key}"${/s-title|s-prompt|s-text|s-big|s-cap|card-t|s-cta|s-sub|s-text2/.test(cls) ? ' data-fit' : ''}>${esc(v)}</${tag}>`;
   switch (sl.type) {
     case 'coverPhoto': return shell(fmt, 'bg-blue cover-photo', n,
       `<div class="tag"><span class="tag-red" data-key="tag">${esc(meta.tag)}</span><span class="tag-date" data-key="tagDate">${esc(meta.tagDate)}</span></div>
@@ -46,20 +61,21 @@ function slideHtml(sl, n, fmt, meta) {
       `<img class="bg-photo" src="../../../${sl.photo}" alt=""><div class="fade"></div>`);
     case 'cover': return shell(fmt, 'bg-blue cover', n,
       `<div class="tag"><span class="tag-red" data-key="tag">${esc(meta.tag)}</span><span class="tag-date" data-key="tagDate">${esc(meta.tagDate)}</span></div>
-       <div class="center v"><div class="tx">${k('title', sl.title, 's-title', 'h1')}${sl.sub ? k('sub', sl.sub, 's-sub') : ''}</div><div class="vis">${VIS[sl.visual]()}</div></div>`, false,
+       <div class="center v"><div class="tx">${k('title', sl.title, 's-title', 'h1')}${sl.sub ? k('sub', sl.sub, 's-sub') : ''}</div><div class="vis">${vis(sl)}</div></div>`, false,
       `<div class="deco-abs" style="top:90px;right:-60px;width:560px;height:560px;opacity:.12">${cursor('#fff', .5)}</div>`);
-    case 'text': return shell(fmt, 'bg-soft' + (sl.visual ? ' has-v' : ''), n, `<div class="center${sl.visual ? ' v' : ''}"><div class="tx"><div class="s-kicker" data-key="kicker">${esc(sl.kicker)}</div>${k('text', sl.text, 's-text')}${sl.text2 ? k('text2', sl.text2, 's-text2') : ''}</div>${sl.visual ? `<div class="vis">${VIS[sl.visual]()}</div>` : ''}</div>`);
+    case 'text': return shell(fmt, 'bg-soft' + (hasV(sl) ? ' has-v' : ''), n, `<div class="center${hasV(sl) ? ' v' : ''}"><div class="tx"><div class="s-kicker" data-key="kicker">${esc(sl.kicker)}</div>${k('text', sl.text, 's-text')}${sl.text2 ? k('text2', sl.text2, 's-text2') : ''}</div>${hasV(sl) ? `<div class="vis">${vis(sl)}</div>` : ''}</div>`);
     case 'number': { const big = k('big', sl.big, 's-big' + (sl.big.length > 5 && !sl.visual ? ' sm' : ''), 'div'), cap = k('cap', sl.cap, 's-cap');
-      return shell(fmt, 'bg-soft' + (sl.visual ? ' has-v' : ''), n, `<div class="center${sl.visual ? ' v' : ''}"><div class="tx"><div class="s-kicker" data-key="kicker">${esc(sl.kicker)}</div>${sl.inline ? `<div class="numrow">${big}${cap}</div>` : big + cap}${sl.text2 ? k('text2', sl.text2, 's-text2') : ''}</div>${sl.visual ? `<div class="vis">${VIS[sl.visual]()}</div>` : ''}</div>`); }
+      return shell(fmt, 'bg-soft' + (hasV(sl) ? ' has-v' : ''), n, `<div class="center${hasV(sl) ? ' v' : ''}"><div class="tx"><div class="s-kicker" data-key="kicker">${esc(sl.kicker)}</div>${sl.inline ? `<div class="numrow">${big}${cap}</div>` : big + cap}${sl.text2 ? k('text2', sl.text2, 's-text2') : ''}</div>${hasV(sl) ? `<div class="vis">${vis(sl)}</div>` : ''}</div>`); }
     case 'split': return shell(fmt, 'bg-soft', n, `<div class="center">
       <div class="card card-w"><div class="card-k" data-key="k1">${esc(sl.k1)}</div>${k('t1', sl.t1, 'card-t')}</div>
       <div class="card card-d"><div class="card-k" data-key="k2">${esc(sl.k2)}</div>${k('t2', sl.t2, 'card-t')}</div></div>`);
-    case 'try': return shell(fmt, 'bg-soft' + (sl.visual ? ' has-v' : ''), n, `<div class="center${sl.visual ? ' v' : ''}"><div class="tx"><div class="s-kicker" data-key="kicker">${esc(sl.kicker)}</div>${k('text', sl.text, 's-text')}</div>${sl.visual ? `<div class="vis">${VIS[sl.visual]()}</div>` : ''}<p class="note" data-key="note" style="margin-top:0">${esc(sl.note)}</p></div>`);
+    case 'try': return shell(fmt, 'bg-soft' + (hasV(sl) ? ' has-v' : ''), n, `<div class="center${hasV(sl) ? ' v' : ''}"><div class="tx"><div class="s-kicker" data-key="kicker">${esc(sl.kicker)}</div>${k('text', sl.text, 's-text')}</div>${hasV(sl) ? `<div class="vis">${vis(sl)}</div>` : ''}<p class="note" data-key="note" style="margin-top:0">${esc(sl.note)}</p></div>`);
+    case 'prompt': return shell(fmt, 'bg-soft', n, `<div class="center"><div class="s-kicker" data-key="kicker">${esc(sl.kicker)}</div><div class="prbox">${k('prompt', sl.prompt, 's-prompt')}</div></div>`);
     case 'closing': return shell(fmt, 'bg-blue', n,
       `<div class="center" style="align-items:center;text-align:center">${k('cta', sl.cta, 's-cta')}${k('sub', sl.sub, 's-sub')}<p class="close-handle" data-key="handle">${esc(meta.handle)}</p><img class="close-logo" src="${LOGO}" alt="Propaganda Adv"></div>`, true);
   }
 }
-const expectOf = (sl, n, meta) => { const e = { counter: `${n}/8` }; for (const [k, v] of Object.entries(sl)) if (!['type', 'visual', 'inline', 'photo'].includes(k)) e[k] = v;
+const expectOf = (sl, n, meta) => { const e = { counter: `${n}/8` }; for (const [k, v] of Object.entries(sl)) if (!['type', 'visual', 'viz', 'inline', 'photo'].includes(k)) e[k] = v;
   if (sl.type === 'cover') { e.tag = meta.tag; e.tagDate = meta.tagDate; } if (sl.type === 'closing') e.handle = meta.handle; return e; };
 
 (async () => {
@@ -80,7 +96,7 @@ const expectOf = (sl, n, meta) => { const e = { counter: `${n}/8` }; for (const 
         if (r.overflow.length) problems.push('OVERFLOW'); if (r.margin.length) problems.push('MARGINI ' + r.margin.slice(0, 3).join('|'));
         if (r.contrast.length) problems.push('CONTRASTO ' + r.contrast.join('|'));
         for (const [k, v] of Object.entries(expectOf(sl, n, meta))) if (r.texts[k] !== v) problems.push(`TESTO ${k}`);
-        for (const [k, f] of Object.entries(r.fonts)) { if (!/^(counter|tag|tagDate|note|kicker|k1|k2)$/.test(k) && k.length < 12 && f.px < 36 && !/^\d+\/8$/.test(k)) problems.push(`FONT ${k} ${f.px}px`); }
+        for (const [k, f] of Object.entries(r.fonts)) { if (!/^(counter|tag|tagDate|note|kicker|k1|k2|prompt)$/.test(k) && k.length < 12 && f.px < 36 && !/^\d+\/8$/.test(k)) problems.push(`FONT ${k} ${f.px}px`); }
         await page.screenshot({ path: path.join(pd, `slide-0${n}.png`), type: 'png' });
         report.push({ post: dir, format: fname, slide: n, fit: r.fit, problems });
         console.log(`${fname.padEnd(9)} ${dir} s${n} fit=${r.fit} ${problems.length ? 'PROBLEMI → ' + problems.join(' || ') : 'ok'}`);

@@ -1,0 +1,11 @@
+Nel 2011 il governo britannico aveva quasi 2.000 siti. Secondo Public Digital, il Government Digital Service ha iniziato sostituendone 1.882 con GOV.UK, a meno del 30% del costo annuo di ciò che sostituiva.
+
+I dati sui costi sono dichiarati dall'agenzia e da GDS, non verificati in modo indipendente.
+
+Lezione: meno siti, fatti meglio. Elenca le tue pagine e chiediti quali servono ancora.
+
+Vuoi un audit del tuo sito? Scrivici AUDIT in DM.
+
+Fonti: Public Digital, blog GDS (23/10/2015).
+
+#webdesign #ux #govuk #casestudy #sitoweb

@@ -1,0 +1,11 @@
+Lo sapevi? Nel loro paper, i team di Booking.com scrivono che tutti i reparti gestiscono più di mille esperimenti in contemporanea e che lavorano così da più di dieci anni.
+
+Il segreto non è un genio del design: è provare, in piccolo, e guardare cosa fanno le persone.
+
+Parti da un solo test sulla tua pagina più visitata.
+
+Vuoi un aiuto a impostarlo? Scrivici TEST in DM.
+
+Fonte: Kaufman, Pitchforth, Vermeer, "Democratizing online controlled experiments at Booking.com".
+
+#abtest #webdesign #ux #marketing #booking
