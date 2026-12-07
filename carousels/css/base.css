@@ -190,3 +190,9 @@ h1,h2,p{font-weight:inherit;overflow-wrap:normal;word-break:normal;hyphens:none}
 .bars{height:520px}
 .cover .bw,.cover .bw-body,.cover .ph-blk{min-height:0}
 .cover .center{min-height:0}
+.cover .center.v{gap:28px;padding-top:0}
+.cover .bw-body{padding:24px;gap:24px}
+.cover .btn{font-size:36px;padding:16px 20px}
+.cover .inp{font-size:36px;padding:14px 22px}
+.cover .bw-col{gap:14px}
+.cover .tx .s-title{font-size:80px}
