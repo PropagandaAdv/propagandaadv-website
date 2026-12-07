@@ -11,6 +11,24 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 const LOGO = '../../../assets/logo-transparent.png';
 const cursor = (c, sw) => `<svg viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3 L19 12 L12 13.5 L9 21 Z"/></svg>`;
 
+
+const PH = '<svg class="ico-l" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>';
+const PLAY = '<svg class="ico-l" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>';
+const CUR = '<div class="cur"><svg viewBox="0 0 24 24"><path d="M5 3 L19 12 L12 13.5 L9 21 Z"/></svg></div>';
+const splash = (cursor, on) => `<div class="bw"><div class="bw-bar"><i></i><i></i><i></i></div><div class="bw-body"><div class="ph-blk">${PH}</div><div class="bw-col"><b class="sk" style="width:85%"></b><b class="sk" style="width:60%"></b><div class="inp${on ? ' on' : ''}">Email</div><div class="btn">Learn More</div></div></div>${cursor ? CUR : ''}</div>`;
+const VIS = {
+  splash: () => splash(true, false),
+  splashEmail: () => splash(false, true),
+  grid: () => {
+    const cells = []; const w = [40, 62, 78, 52];
+    for (let r = 0; r < 4; r++) for (let c = 0; c < 6; c++) cells.push(`<div class="c">${c < 3 ? PH : PLAY}<b style="width:${w[r]}%"></b></div>`);
+    return `<div class="g24-h"><span>3 foto</span><span>3 video</span></div><div class="g24">${cells.join('')}</div>`;
+  },
+  bars: () => `<div class="bars"><div class="bar"><span class="v">8,26%</span><div class="col" style="height:${Math.round(8.26 / 11.6 * 300)}px"></div><span class="l">Pagina originale</span></div><div class="bar best"><span class="v">11,6%</span><div class="col" style="height:300px"></div><span class="l">Versione vincente</span></div></div>`,
+  vf: () => `<div class="pair"><div class="pc best">${PH}<span class="n">Foto</span><span class="s">Hanno vinto</span></div><div class="pc lose">${PLAY}<span class="n">Video</span><span class="s">Hanno perso</span></div></div>`,
+  ab: () => `<div class="pair ab"><div class="pc"><span class="tagl">A</span><div class="btn g">Invia</div></div><div class="pc"><span class="tagl">B</span><div class="btn">Ricevi il preventivo</div></div></div>`,
+};
+
 function footer(n, closing) {
   const counter = `<span class="counter" data-key="counter">${n}/8</span>`;
   if (closing) return `<div class="footer">${counter}</div>`;
@@ -22,21 +40,22 @@ const shell = (fmt, bg, n, inner, closing, extra = '') =>
 function slideHtml(sl, n, fmt, meta) {
   const k = (key, v, cls, tag = 'p') => `<${tag} class="${cls}" data-key="${key}"${/s-title|s-text|s-big|s-cap|card-t|s-cta|s-sub|s-text2/.test(cls) ? ' data-fit' : ''}>${esc(v)}</${tag}>`;
   switch (sl.type) {
-    case 'cover': return shell(fmt, 'bg-blue', n,
+    case 'cover': return shell(fmt, 'bg-blue cover', n,
       `<div class="tag"><span class="tag-red" data-key="tag">${esc(meta.tag)}</span><span class="tag-date" data-key="tagDate">${esc(meta.tagDate)}</span></div>
-       <div class="center">${k('title', sl.title, 's-title', 'h1')}${k('sub', sl.sub, 's-sub')}</div>`, false,
+       <div class="center v"><div class="tx">${k('title', sl.title, 's-title', 'h1')}${sl.sub ? k('sub', sl.sub, 's-sub') : ''}</div><div class="vis">${VIS[sl.visual]()}</div></div>`, false,
       `<div class="deco-abs" style="top:90px;right:-60px;width:560px;height:560px;opacity:.12">${cursor('#fff', .5)}</div>`);
-    case 'text': return shell(fmt, 'bg-soft', n, `<div class="center"><div class="s-kicker" data-key="kicker">${esc(sl.kicker)}</div>${k('text', sl.text, 's-text')}${sl.text2 ? k('text2', sl.text2, 's-text2') : ''}</div>`);
-    case 'number': return shell(fmt, 'bg-soft', n, `<div class="center"><div class="s-kicker" data-key="kicker">${esc(sl.kicker)}</div>${k('big', sl.big, 's-big' + (sl.big.length > 5 ? ' sm' : ''), 'div')}${k('cap', sl.cap, 's-cap')}${sl.text2 ? k('text2', sl.text2, 's-text2') : ''}</div>`);
+    case 'text': return shell(fmt, 'bg-soft' + (sl.visual ? ' has-v' : ''), n, `<div class="center${sl.visual ? ' v' : ''}"><div class="tx"><div class="s-kicker" data-key="kicker">${esc(sl.kicker)}</div>${k('text', sl.text, 's-text')}${sl.text2 ? k('text2', sl.text2, 's-text2') : ''}</div>${sl.visual ? `<div class="vis">${VIS[sl.visual]()}</div>` : ''}</div>`);
+    case 'number': { const big = k('big', sl.big, 's-big' + (sl.big.length > 5 && !sl.visual ? ' sm' : ''), 'div'), cap = k('cap', sl.cap, 's-cap');
+      return shell(fmt, 'bg-soft' + (sl.visual ? ' has-v' : ''), n, `<div class="center${sl.visual ? ' v' : ''}"><div class="tx"><div class="s-kicker" data-key="kicker">${esc(sl.kicker)}</div>${sl.inline ? `<div class="numrow">${big}${cap}</div>` : big + cap}${sl.text2 ? k('text2', sl.text2, 's-text2') : ''}</div>${sl.visual ? `<div class="vis">${VIS[sl.visual]()}</div>` : ''}</div>`); }
     case 'split': return shell(fmt, 'bg-soft', n, `<div class="center">
       <div class="card card-w"><div class="card-k" data-key="k1">${esc(sl.k1)}</div>${k('t1', sl.t1, 'card-t')}</div>
       <div class="card card-d"><div class="card-k" data-key="k2">${esc(sl.k2)}</div>${k('t2', sl.t2, 'card-t')}</div></div>`);
-    case 'try': return shell(fmt, 'bg-soft', n, `<div class="center"><div class="s-kicker" data-key="kicker">${esc(sl.kicker)}</div>${k('text', sl.text, 's-text')}<p class="note" data-key="note">${esc(sl.note)}</p></div>`);
+    case 'try': return shell(fmt, 'bg-soft' + (sl.visual ? ' has-v' : ''), n, `<div class="center${sl.visual ? ' v' : ''}"><div class="tx"><div class="s-kicker" data-key="kicker">${esc(sl.kicker)}</div>${k('text', sl.text, 's-text')}</div>${sl.visual ? `<div class="vis">${VIS[sl.visual]()}</div>` : ''}<p class="note" data-key="note" style="margin-top:0">${esc(sl.note)}</p></div>`);
     case 'closing': return shell(fmt, 'bg-blue', n,
       `<div class="center" style="align-items:center;text-align:center">${k('cta', sl.cta, 's-cta')}${k('sub', sl.sub, 's-sub')}<p class="close-handle" data-key="handle">${esc(meta.handle)}</p><img class="close-logo" src="${LOGO}" alt="Propaganda Adv"></div>`, true);
   }
 }
-const expectOf = (sl, n, meta) => { const e = { counter: `${n}/8` }; for (const [k, v] of Object.entries(sl)) if (k !== 'type') e[k] = v;
+const expectOf = (sl, n, meta) => { const e = { counter: `${n}/8` }; for (const [k, v] of Object.entries(sl)) if (!['type', 'visual', 'inline'].includes(k)) e[k] = v;
   if (sl.type === 'cover') { e.tag = meta.tag; e.tagDate = meta.tagDate; } if (sl.type === 'closing') e.handle = meta.handle; return e; };
 
 (async () => {

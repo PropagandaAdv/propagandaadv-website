@@ -7,14 +7,61 @@
       "tag": "Case study",
       "tagDate": "2007-2008",
       "slides": [
-        { "type": "cover", "title": "Un test su un bottone ha portato il 40% di iscrizioni in più alla campagna di Obama", "sub": "Come un esperimento sul sito ha cambiato i numeri di una campagna presidenziale." },
-        { "type": "text", "kicker": "Il contesto", "text": "Dicembre 2007. Il sito di Barack Obama ha una pagina d'ingresso con un solo obiettivo: raccogliere indirizzi email.", "text2": "Il responsabile analisi, Dan Siroker, non sceglie a gusto. Fa un test." },
-        { "type": "number", "kicker": "Il test", "big": "24", "cap": "versioni della stessa pagina: 4 bottoni, 3 foto e 3 video.", "text2": "310.382 visitatori, ognuno ne vede una a caso." },
-        { "type": "number", "kicker": "Il risultato", "big": "+40,6%", "cap": "di iscrizioni: dall'8,26% all'11,6% dei visitatori.", "text2": "Vince la foto di famiglia con il bottone \"Learn More\"." },
-        { "type": "text", "kicker": "La sorpresa", "text": "Tutti i video hanno fatto peggio di tutte le foto.", "text2": "Anche quello che lo staff preferiva." },
-        { "type": "split", "k1": "In parole semplici", "t1": "Quello che pensa chi lavora al sito conta meno di quello che fanno i visitatori. Provare costa poco, indovinare costa caro.", "k2": "Per gli addetti ai lavori", "t2": "Test multivariato full-factorial con Google Website Optimizer: ogni combinazione di bottone e contenuto è testata insieme, circa 13.000 visitatori per versione." },
-        { "type": "try", "kicker": "Da provare sul tuo sito", "text": "Scrivi due testi diversi per il bottone principale e confronta le richieste che arrivano con ciascuno.", "note": "Fonte: Dan Siroker, Optimizely, 29 novembre 2010. I 60 milioni di dollari di donazioni sono una stima dell'autore, non un dato misurato." },
-        { "type": "closing", "cta": "Salva il post e testa il tuo sito prima di rifarlo.", "sub": "Vuoi un parere sul tuo? Scrivici \"TEST\" in DM." }
+        {
+          "type": "cover",
+          "title": "Un test su un bottone ha portato il 40% di iscrizioni in più alla campagna di Obama",
+          "visual": "splash"
+        },
+        {
+          "type": "text",
+          "kicker": "Il contesto",
+          "text": "Dicembre 2007. Il sito di Barack Obama ha una pagina d'ingresso con un solo obiettivo: raccogliere indirizzi email.",
+          "text2": "Il responsabile analisi, Dan Siroker, non sceglie a gusto. Fa un test.",
+          "visual": "splashEmail"
+        },
+        {
+          "type": "number",
+          "kicker": "Il test",
+          "big": "24",
+          "cap": "versioni della stessa pagina: 4 bottoni, 3 foto e 3 video.",
+          "text2": "310.382 visitatori, ognuno ne vede una a caso.",
+          "visual": "grid",
+          "inline": true
+        },
+        {
+          "type": "number",
+          "kicker": "Il risultato",
+          "big": "+40,6%",
+          "cap": "di iscrizioni: dall'8,26% all'11,6% dei visitatori.",
+          "text2": "Vince la foto di famiglia con il bottone \"Learn More\".",
+          "visual": "bars"
+        },
+        {
+          "type": "text",
+          "kicker": "La sorpresa",
+          "text": "Tutti i video hanno fatto peggio di tutte le foto.",
+          "text2": "Anche quello che lo staff preferiva.",
+          "visual": "vf"
+        },
+        {
+          "type": "split",
+          "k1": "In parole semplici",
+          "t1": "Quello che pensa chi lavora al sito conta meno di quello che fanno i visitatori. Provare costa poco, indovinare costa caro.",
+          "k2": "Per gli addetti ai lavori",
+          "t2": "Test multivariato full-factorial con Google Website Optimizer: ogni combinazione di bottone e contenuto è testata insieme, circa 13.000 visitatori per versione."
+        },
+        {
+          "type": "try",
+          "kicker": "Da provare sul tuo sito",
+          "text": "Scrivi due testi diversi per il bottone principale e confronta le richieste che arrivano con ciascuno.",
+          "note": "Fonte: Dan Siroker, Optimizely, 29 novembre 2010. I 60 milioni di dollari di donazioni sono una stima dell'autore, non un dato misurato.",
+          "visual": "ab"
+        },
+        {
+          "type": "closing",
+          "cta": "Salva il post e testa il tuo sito prima di rifarlo.",
+          "sub": "Vuoi un parere sul tuo? Scrivici \"TEST\" in DM."
+        }
       ],
       "caption": "Un bottone e una foto hanno cambiato i numeri di una campagna presidenziale.\n\nNel 2007 il team di Obama ha testato 24 versioni della pagina d'ingresso del sito su 310.382 visitatori. La combinazione vincente ha portato il 40,6% di iscrizioni in più. E i video, che lo staff preferiva, sono andati peggio di tutte le foto.\n\nLezione per il tuo sito: prima di rifarlo, prova. Salva il post.\n\nVuoi un parere sul tuo sito? Scrivici TEST in DM.\n\nFonte: Dan Siroker, Optimizely (29/11/2010). I 60 milioni di dollari sono una stima dell'autore.\n\n#webdesign #sitoweb #abtest #marketing #casestudy"
     }
