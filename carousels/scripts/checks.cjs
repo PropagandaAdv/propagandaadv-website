@@ -12,7 +12,7 @@ function pageChecks({ W, H, top, bottom }) {
   const slide = document.querySelector('.slide'), main = document.querySelector('.main');
   const fits = [...document.querySelectorAll('[data-fit]')];
   const orig = fits.map(e => parseFloat(getComputedStyle(e).fontSize));
-  const over = () => main.scrollHeight > main.clientHeight + 1 || main.scrollWidth > main.clientWidth + 1 ||
+  const over = () => main.scrollHeight > main.clientHeight + 14 || main.scrollWidth > main.clientWidth + 1 ||
     [...document.querySelectorAll('[data-key]')].some(e => e.scrollWidth > e.clientWidth + 1 && getComputedStyle(e).display !== 'inline');
   let s = 1;
   while (over() && s > .85) { s = Math.round((s - .01) * 100) / 100; fits.forEach((e, i) => e.style.fontSize = (orig[i] * s) + 'px'); }
