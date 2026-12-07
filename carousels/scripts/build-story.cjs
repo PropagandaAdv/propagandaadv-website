@@ -40,6 +40,10 @@ const shell = (fmt, bg, n, inner, closing, extra = '') =>
 function slideHtml(sl, n, fmt, meta) {
   const k = (key, v, cls, tag = 'p') => `<${tag} class="${cls}" data-key="${key}"${/s-title|s-text|s-big|s-cap|card-t|s-cta|s-sub|s-text2/.test(cls) ? ' data-fit' : ''}>${esc(v)}</${tag}>`;
   switch (sl.type) {
+    case 'coverPhoto': return shell(fmt, 'bg-blue cover-photo', n,
+      `<div class="tag"><span class="tag-red" data-key="tag">${esc(meta.tag)}</span><span class="tag-date" data-key="tagDate">${esc(meta.tagDate)}</span></div>
+       <div class="tx">${k('title', sl.title, 's-title', 'h1')}</div>`, false,
+      `<img class="bg-photo" src="../../../${sl.photo}" alt=""><div class="fade"></div>`);
     case 'cover': return shell(fmt, 'bg-blue cover', n,
       `<div class="tag"><span class="tag-red" data-key="tag">${esc(meta.tag)}</span><span class="tag-date" data-key="tagDate">${esc(meta.tagDate)}</span></div>
        <div class="center v"><div class="tx">${k('title', sl.title, 's-title', 'h1')}${sl.sub ? k('sub', sl.sub, 's-sub') : ''}</div><div class="vis">${VIS[sl.visual]()}</div></div>`, false,
@@ -55,7 +59,7 @@ function slideHtml(sl, n, fmt, meta) {
       `<div class="center" style="align-items:center;text-align:center">${k('cta', sl.cta, 's-cta')}${k('sub', sl.sub, 's-sub')}<p class="close-handle" data-key="handle">${esc(meta.handle)}</p><img class="close-logo" src="${LOGO}" alt="Propaganda Adv"></div>`, true);
   }
 }
-const expectOf = (sl, n, meta) => { const e = { counter: `${n}/8` }; for (const [k, v] of Object.entries(sl)) if (!['type', 'visual', 'inline'].includes(k)) e[k] = v;
+const expectOf = (sl, n, meta) => { const e = { counter: `${n}/8` }; for (const [k, v] of Object.entries(sl)) if (!['type', 'visual', 'inline', 'photo'].includes(k)) e[k] = v;
   if (sl.type === 'cover') { e.tag = meta.tag; e.tagDate = meta.tagDate; } if (sl.type === 'closing') e.handle = meta.handle; return e; };
 
 (async () => {

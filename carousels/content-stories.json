@@ -8,9 +8,9 @@
       "tagDate": "2007-2008",
       "slides": [
         {
-          "type": "cover",
+          "type": "coverPhoto",
           "title": "Un test su un bottone ha portato il 40% di iscrizioni in più alla campagna di Obama",
-          "visual": "splash"
+          "photo": "assets/photos/obama-ab-phones.jpg"
         },
         {
           "type": "text",

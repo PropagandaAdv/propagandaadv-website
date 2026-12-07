@@ -196,3 +196,20 @@ h1,h2,p{font-weight:inherit;overflow-wrap:normal;word-break:normal;hyphens:none}
 .cover .inp{font-size:36px;padding:14px 22px}
 .cover .bw-col{gap:14px}
 .cover .tx .s-title{font-size:80px}
+
+/* ===== copertina foto a tutto schermo (stile reference) ===== */
+.slide.cover-photo{background:var(--blue)}
+.cover-photo .bg-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+.cover-photo .fade{position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(to top,#233DFF 0%,#233DFF 34%,rgba(35,61,255,.88) 52%,rgba(35,61,255,0) 100%)}
+.cover-photo .main{z-index:2;justify-content:space-between}
+.cover-photo .footer{position:relative;z-index:2}
+.cover-photo .tag-date{background:var(--ink);color:var(--white);border-radius:12px;padding:16px 22px}
+.cover-photo .tag-red{box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.cover-photo .tx{margin-top:auto}
+.cover-photo .s-title{font-size:92px;line-height:1.02;text-shadow:none}
+.cover-photo .bg-photo{bottom:auto;height:68%;object-position:50% 16%}
+.cover-photo .fade{height:50%;background:linear-gradient(to top,#233DFF 0%,#233DFF 52%,rgba(35,61,255,.85) 66%,rgba(35,61,255,0) 100%)}
+.cover-photo .s-title{font-size:72px}
+body.tiktok .cover-photo .s-title{font-size:92px}
+.cover-photo .bg-photo{height:62%;object-position:50% 27%}
+.cover-photo .fade{height:52%;background:linear-gradient(to top,#233DFF 0%,#233DFF 76%,rgba(35,61,255,0) 100%)}
